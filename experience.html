@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — quantitative research internships at QuantInv, Kaifeng and QuantRoad.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261203-exp9">
+</head>
+<body data-title-en="Experience" data-title-zh="实习经历">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html" class="active" aria-current="page"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <h1><span class="en">Experience</span><span class="zh">实习经历</span></h1>
+      <p><span class="en">Three quantitative fund internships. Open each one for a mind map of the work and a detailed write-up of every project.</span><span class="zh">三段量化私募实习。点开每一段，可以看到工作内容的思维导图和每个项目的详细说明。</span></p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap stack">
+      <a class="card exp-link" href="exp-quantinv.html">
+        <div class="entry-head">
+          <h3><span class="en">Shanghai QuantInv Asset Management</span><span class="zh">上海宽投资产管理有限公司</span></h3>
+          <span class="when"><span class="en">Jun. 2025 – Sept. 2025</span><span class="zh">2025.06 – 2025.09</span></span>
+        </div>
+        <p class="entry-sub"><span class="en">Quantitative Strategy Research Intern<span class="dot">·</span>Shanghai<span class="dot">·</span>Quantitative hedge fund, US$1.4B+ AUM</span><span class="zh">量化策略研究实习生<span class="dot">·</span>上海</span></p>
+        <ul class="did">
+          <li><span class="en"><b>Commodity cross-sectional factors:</b> Built skewness, momentum, reversal and term-structure factors from 1.3M contract-day records on a point-in-time liquid universe; tested them with Rank IC and Fama–MacBeth, combined signals by equal weights and Ridge, and ran an integer-lot long–short account backtest. Skewness led with IC 0.028 and a 0.54 net Sharpe, rising to 0.72 with monthly rebalancing.</span><span class="zh"><b>商品期货截面因子：</b>基于 130 万条独立合约日记录和按历史时点筛选的流动性品种池，构建负偏度、动量、短期反转、期限结构因子，用 Rank IC、Fama–MacBeth 检验，以等权和 Ridge 合成信号并做整数手数多空账户回测；负偏度 IC 最高（0.028），扣成本后夏普 0.54，改为月度调仓后提升至 0.72。</span></li>
+          <li><span class="en"><b>Calendar-spread arbitrage:</b> Traded Z-score bands on Kalman-filtered main/sub-main spreads in 8 commodities (Sharpe 0.86; 0.76 after fees). Diagnosed by economic anchor: rebar's anchor was too weak, gold's too strong, and copper/aluminum's moderate, with the best gross returns.</span><span class="zh"><b>跨期套利策略：</b>构建主力与次主力套利对，用 ADF 检验和卡尔曼滤波估计时变均值，按 Z-score 开平仓，扩展至 8 个品种，夏普 0.86（扣手续费后 0.76）；按价差的经济锚分品种诊断：螺纹锚弱、黄金锚过强，铜铝锚适中、毛收益最好。</span></li>
+          <li><span class="en"><b>Holiday effects in equities:</b> Modeled A-share index returns with ARMA(1,1)-GARCH(1,1), holiday dummies and GARCH-in-Mean; post-holiday premia concentrated in small/mid caps after the Spring Festival. With tradable ETFs after costs (2015–2025), Spring Festival CSI 500 ETF trades averaged 4.2% net (11 events, 82% win rate) and GARCH sizing cut max drawdown from about 20% to 10%. A post-Spring-Festival size spread (long CSI 1000, short β × CSI 300, 5 sessions) was positive in 10 of 11 years (3.4% average excess); implemented with an ETF and short IF futures, all 8 trades in 2019–2026 were profitable after costs — a small-cap tilt for index enhancement.</span><span class="zh"><b>节假日效应：</b>以 ARMA(1,1)-GARCH(1,1) 加节前、节后虚拟变量及 GARCH-M 刻画 A 股宽基指数收益；节后效应在春节前后的中小盘指数上最强；以可交易宽基 ETF 扣成本复现（2015–2025）：中证500 ETF 春节交易平均净收益 4.2%（11 次，胜率 82%），GARCH 控仓使最大回撤由约 20% 降至约 10%；进一步构建春节后 5 日规模价差（多中证1000、空 β 倍沪深300），11 年中 10 年为正、平均超额 3.4%，以 ETF 加 IF 空头实现，2019–2026 年 8 次扣成本后全部盈利，可用于指数增强的小盘择时。</span></li>
+        </ul>
+        <span class="go-more"><span class="en">Mind map &amp; details — data sources, frequency, instruments, breadth →</span><span class="zh">思维导图与详细说明（含数据来源、频率、品种、宽度）→</span></span>
+      </a>
+      <a class="card exp-link" href="exp-kaifeng.html">
+        <div class="entry-head">
+          <h3><span class="en">Shenzhen Kaifeng Investment Management</span><span class="zh">深圳市凯丰投资管理有限公司</span></h3>
+          <span class="when"><span class="en">Dec. 2024 – Mar. 2025</span><span class="zh">2024.12 – 2025.03</span></span>
+        </div>
+        <p class="entry-sub"><span class="en">Quantitative Asset Allocation Intern<span class="dot">·</span>Shenzhen<span class="dot">·</span>Macro &amp; quantitative hedge fund, US$1.4B+ AUM</span><span class="zh">资产配置量化实习生<span class="dot">·</span>深圳</span></p>
+        <ul class="did">
+          <li><span class="en"><b>A-share sentiment factors:</b> Built sentiment signals centered on limit-up counts, market turnover and large- vs. small-order flow; set directions by economic logic and tested them with IC/ICIR and multivariate regressions, finding size-dependent effects (order flow continued for CSI 500/1000 but reversed for CSI 300/SSE 50).</span><span class="zh"><b>A 股情绪因子：</b>以涨停家数、两市成交额和大小单资金流为核心构建情绪信号，按经济逻辑确定方向，用 IC、ICIR 与多元回归检验；发现大小盘效应不同：大小单资金流对中证500/1000 呈延续、对沪深300/上证50 呈反转。</span></li>
+          <li><span class="en"><b>Index timing &amp; validation:</b> Built threshold long/short rules; the best CSI 500 signal (ChiNext limit-up count; 2012–2021, before costs) earned 19.5% annualized, Sharpe 0.96, 24.1% max drawdown. Rebuilt the signals and order-flow data through 2025, validated them out of sample on 2022–2025 data, and traced order-flow signal decay to algorithmic order splitting (large-order share 55% → 43%).</span><span class="zh"><b>股指择时与样本外检验：</b>设计阈值多空规则，中证500 上最优信号为创业板涨停家数（2012–2021 年回测，未扣成本）：年化 19.5%，夏普 0.96，最大回撤 24.1%；将信号与大小单资金流数据重建至 2025 年，在 2022–2025 年数据上做样本外检验，定位资金流信号衰减源于算法拆单（大单占比由 55% 降至 43%）。</span></li>
+        </ul>
+        <span class="go-more"><span class="en">Mind map &amp; details — data sources, frequency, instruments, breadth →</span><span class="zh">思维导图与详细说明（含数据来源、频率、品种、宽度）→</span></span>
+      </a>
+      <a class="card exp-link" href="exp-quantroad.html">
+        <div class="entry-head">
+          <h3><span class="en">Shanghai QuantRoad Private Fund Management</span><span class="zh">上海骞瑞私募基金管理有限公司</span></h3>
+          <span class="when"><span class="en">Jun. 2024 – Oct. 2024</span><span class="zh">2024.06 – 2024.10</span></span>
+        </div>
+        <p class="entry-sub"><span class="en">Quantitative Research Intern<span class="dot">·</span>Shanghai<span class="dot">·</span>Quantitative market-neutral fund, AUM under US$0.7B</span><span class="zh">量化研究实习生<span class="dot">·</span>上海</span></p>
+        <ul class="did">
+          <li><span class="en"><b>Option return prediction:</b> Forecast option returns from moneyness, maturity, implied volatility and Delta; neural networks beat decision trees (Rank IC 0.06 vs. 0.04). Re-targeted delta-hedged 5-day returns on 50ETF/300ETF options (Rank IC 0.038 → 0.088), with an ensemble decile long–short at 1.09 net Sharpe and ML selection beating naive short volatility by 7.8% a year held out (t = 3.89).</span><span class="zh"><b>期权收益预测：</b>以价值度、剩余期限、隐含波动率、Delta 为特征，神经网络 Rank IC 0.06，优于决策树的 0.04；改以 Delta 对冲后的 5 日收益为目标，50ETF、300ETF 期权 Rank IC 由 0.038 提升至 0.088，集成模型十分组多空扣成本后夏普 1.09，模型选约的卖方波动率组合在留出期年化多赚 7.8%（t = 3.89）。</span></li>
+          <li><span class="en"><b>Fundamental equity selection:</b> Replicated 20+ sell-side valuation and profitability factors in Julia and Python with investability screens (suspended, ST, illiquid names) and evaluated them via cross-sectional sorts and long–short backtests.</span><span class="zh"><b>基本面选股：</b>用 Julia 与 Python 复现卖方研报中 20 余个估值与盈利因子，剔除停牌、ST 与流动性不足个股后，以截面分组和多空回测评估选股效果。</span></li>
+          <li><span class="en"><b>Research data infrastructure:</b> Maintained configurable SQL pipelines over 30+ source tables that incrementally updated the firm's A-share research database; extended them into a bitemporal point-in-time database with versioned price adjustments, showing that incrementally maintained forward-adjusted prices create spurious returns of up to 251% (98 checks passed).</span><span class="zh"><b>研究数据库：</b>维护覆盖 30 余张源表的可配置 SQL 增量更新流程，持续更新公司 A 股研究数据库；并扩展为支持历史时点查询与版本化复权的双时态数据库，证明增量维护的前复权表会产生虚假收益（最大误差 251%），共通过 98 项核验。</span></li>
+        </ul>
+        <span class="go-more"><span class="en">Mind map &amp; details — data sources, frequency, instruments, breadth →</span><span class="zh">思维导图与详细说明（含数据来源、频率、品种、宽度）→</span></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=20261203-exp9"></script>
+</body>
+</html>

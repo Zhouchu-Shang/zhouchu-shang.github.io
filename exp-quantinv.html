@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuantInv · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — Quantitative Strategy Research Intern at Shanghai QuantInv Asset Management: mind map and details.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261203-exp9">
+</head>
+<body data-title-en="QuantInv" data-title-zh="宽投资产">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html" class="active" aria-current="page"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <a class="back-link" href="experience.html"><span class="en">← All experience</span><span class="zh">← 返回实习经历</span></a>
+      <h1><span class="en">Shanghai QuantInv Asset Management</span><span class="zh">上海宽投资产管理有限公司</span></h1>
+      <p><span class="en">Quantitative Strategy Research Intern · Shanghai · Jun. 2025 – Sept. 2025 · Quantitative hedge fund, US$1.4B+ AUM</span><span class="zh">量化策略研究实习生 · 上海 · 2025.06 – 2025.09</span></p>
+      <p class="intro"><span class="en">Three research tasks on China futures and A-share indices. All three were built on realistic trading assumptions — contract-level data instead of spliced continuous series, integer lots, transaction costs and roll costs — and the holiday study was carried through to tradable ETFs and index futures.</span><span class="zh">三个课题都围绕中国期货和 A 股指数，并且都尽量贴近实盘：用逐合约数据而不是拼接的连续合约，按整数手数交易，扣除手续费、滑点和换月成本；节假日效应进一步落地到可交易的 ETF 和股指期货。</span></p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap wrap-wide">
+      <p class="section-title"><span class="en">Mind map</span><span class="zh">思维导图</span></p>
+      <div class="card mm-card mm-deep">
+        <div class="mm" role="group" aria-label="Mind map">
+          <div class="mm-root">
+            <div class="co"><span class="en">QuantInv</span><span class="zh">宽投资产</span></div>
+            <div class="meta"><span class="en">Quantitative Strategy Research Intern</span><span class="zh">量化策略研究实习生</span><br><span class="en">Jun. 2025 – Sept. 2025</span><span class="zh">2025.06 – 2025.09</span></div>
+          </div>
+          <ul class="mm-branches">
+        <li class="mm-branch" style="--c: var(--b1)">
+          <div class="mm-node"><span class="en">Commodity cross-sectional factors</span><span class="zh">商品期货截面因子</span></div>
+          <ul class="mm-branches mm-sub">
+            <li class="mm-branch" style="--c: var(--l0)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Foundation</span><span class="zh">基础</span></span><span class="nm"><span class="en">Data and hypotheses</span><span class="zh">数据与假设</span></span><span class="qq"><span class="en">Can the backtest cheat? Why should it work?</span><span class="zh">回测会不会“作弊”？为什么应该有效？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Data</span><span class="zh">数据</span></span><span class="en">71 products, ~1.3M contract-days; returns inside each contract</span><span class="zh">71 个品种，约 130 万条合约日；收益在单个合约内计算</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Universe</span><span class="zh">品种池</span></span><span class="en">Rebuilt daily from what was known then; ~50 products a day</span><span class="zh">每天只用当时信息重建，约 50 个品种</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Hypotheses</span><span class="zh">假设</span></span><span class="en">Skewness (lottery demand, hedging pressure) vs. momentum, reversal, term structure</span><span class="zh">偏度（彩票偏好、套保压力），对照动量、反转、期限结构</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l1)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 1</span><span class="zh">第一层</span></span><span class="nm"><span class="en">Signal tests</span><span class="zh">信号检验</span></span><span class="qq"><span class="en">Does skewness predict, on its own?</span><span class="zh">偏度能预测吗？是独立的吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Metric</span><span class="zh">指标</span></span><span class="en">Daily rank IC, overlap-robust t-statistics, Holm correction</span><span class="zh">每日 Rank IC、考虑重叠的 t 值、Holm 校正</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Independence</span><span class="zh">独立性</span></span><span class="en">Fama–MacBeth and residual IC against the other factors</span><span class="zh">Fama–MacBeth 与残差 IC，控制其他因子</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Split</span><span class="zh">划分</span></span><span class="en">2021 – 2025H1 left untouched while designing</span><span class="zh">设计阶段不碰 2021 – 2025H1 评估期</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l2)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 2</span><span class="zh">第二层</span></span><span class="nm"><span class="en">Tradable portfolio</span><span class="zh">可交易组合</span></span><span class="qq"><span class="en">Can it be traded?</span><span class="zh">能不能真的交易？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Structure</span><span class="zh">结构</span></span><span class="en">Market-neutral long–short, risk-balanced, volatility-targeted</span><span class="zh">多空中性、风险均衡、按目标波动缩放</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Limits</span><span class="zh">约束</span></span><span class="en">Caps on gross, product, sector and margin exposure</span><span class="zh">限制总敞口、单品种、板块和保证金</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Account</span><span class="zh">账户</span></span><span class="en">Whole contracts, roll costs on both legs, volume caps</span><span class="zh">整数手数，换月两腿计成本，受成交量约束</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l3)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 3</span><span class="zh">第三层</span></span><span class="nm"><span class="en">Robustness</span><span class="zh">稳健性</span></span><span class="qq"><span class="en">What could break it?</span><span class="zh">什么会让它失效？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Horizon</span><span class="zh">时间尺度</span></span><span class="en">IC rises as the horizon nears the signal's own time scale</span><span class="zh">预测期接近信号的时间尺度时，IC 上升</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Rebalance</span><span class="zh">调仓日</span></span><span class="en">Monthly: positive on all 4 staggered start days, average 0.72</span><span class="zh">月度调仓在 4 个错开的调仓日都为正，平均 0.72</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Regimes</span><span class="zh">时代</span></span><span class="en">Checked year by year and around the 2021 policy interventions</span><span class="zh">逐年检验，并检查 2021 年政策干预前后</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l6)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Conclusion</span><span class="zh">结论</span></span><span class="nm"><span class="en">What holds up</span><span class="zh">最终结论</span></span><span class="qq"><span class="en">What is left?</span><span class="zh">最后留下了什么？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Result</span><span class="zh">结果</span></span><span class="en">Skewness strongest: IC 0.028, net Sharpe 0.54 → 0.72 monthly</span><span class="zh">负偏度最强：IC 0.028，夏普 0.54 → 月度 0.72</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Lesson</span><span class="zh">经验</span></span><span class="en">Match rebalancing to the signal's horizon; report several rebalance dates</span><span class="zh">调仓频率匹配信号尺度；比较时报告多个调仓日</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Use</span><span class="zh">用途</span></span><span class="en">A cross-sectional diversifier next to time-series trend</span><span class="zh">作为时间序列趋势旁的截面分散化补充</span></span></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="mm-branch" style="--c: var(--b2)">
+          <div class="mm-node"><span class="en">Calendar-spread arbitrage</span><span class="zh">跨期套利</span></div>
+          <ul class="mm-branches mm-sub">
+            <li class="mm-branch" style="--c: var(--l0)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Foundation</span><span class="zh">基础</span></span><span class="nm"><span class="en">Data and economics</span><span class="zh">数据与经济逻辑</span></span><span class="qq"><span class="en">Why should spreads revert?</span><span class="zh">价差为什么会回归？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Data</span><span class="zh">数据</span></span><span class="en">Contract-level prices; pairs chosen from the previous day's information</span><span class="zh">逐合约行情；主力、次主力只用前一天的信息确定</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Carry</span><span class="zh">持有成本</span></span><span class="en">Far premium capped by full carry; near premium uncapped</span><span class="zh">远月升水受满持有成本约束，近月升水没有上限</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Direction</span><span class="zh">方向</span></span><span class="en">Long- and short-carry trades judged separately</span><span class="zh">正套、反套分开评估</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l1)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 1</span><span class="zh">第一层</span></span><span class="nm"><span class="en">Rebar: model and signal</span><span class="zh">螺纹钢：模型与信号</span></span><span class="qq"><span class="en">How to track a moving mean?</span><span class="zh">怎样跟踪会移动的均值？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Tests</span><span class="zh">检验</span></span><span class="en">ADF and seasonality: the centre moves with fundamentals and policy</span><span class="zh">ADF 与季节性：价差中枢随基本面和政策移动</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Model</span><span class="zh">模型</span></span><span class="en">Kalman filter for a time-varying mean</span><span class="zh">卡尔曼滤波估计时变均值</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Signal</span><span class="zh">信号</span></span><span class="en">Z-scores from one-step-ahead errors — no look-ahead</span><span class="zh">用一步预测误差构造 Z-score，不偷看未来</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l2)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 2</span><span class="zh">第二层</span></span><span class="nm"><span class="en">Portfolio</span><span class="zh">多品种组合</span></span><span class="qq"><span class="en">Does it generalise?</span><span class="zh">能推广到多个品种吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Scope</span><span class="zh">范围</span></span><span class="en">8 products: ferrous, base metals, chemicals</span><span class="zh">8 个品种：黑色、有色、化工</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Sizing</span><span class="zh">配权</span></span><span class="en">Risk-balanced; spread P&Ls nearly uncorrelated</span><span class="zh">风险均衡；品种之间盈亏几乎不相关</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Result</span><span class="zh">结果</span></span><span class="en">Sharpe 0.86, 0.76 after fees</span><span class="zh">夏普 0.86，扣手续费后 0.76</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l3)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 3</span><span class="zh">第三层</span></span><span class="nm"><span class="en">Diagnosis and fair value</span><span class="zh">诊断与公允价差</span></span><span class="qq"><span class="en">Where does it work, and why?</span><span class="zh">在哪里有效？为什么？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Anchor</span><span class="zh">经济锚</span></span><span class="en">Rebar too weak, gold too strong, copper/aluminum in between</span><span class="zh">螺纹锚太弱，黄金锚过强，铜铝居中</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Regimes</span><span class="zh">市场状态</span></span><span class="en">Pays in temporary squeezes that revert, not in one-way shocks</span><span class="zh">临时挤压后回落时赚钱，单向冲击时不赚</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Fair value</span><span class="zh">公允价差</span></span><span class="en">Index futures: part of the discount is hedging pressure, not mispricing</span><span class="zh">股指期货：贴水里有一部分是对冲压力，不是定价错误</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l6)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Conclusion</span><span class="zh">结论</span></span><span class="nm"><span class="en">What holds up</span><span class="zh">最终结论</span></span><span class="qq"><span class="en">What is left?</span><span class="zh">最后留下了什么？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Fair level</span><span class="zh">合理水平</span></span><span class="en">Judge a spread against carry and inventories, not only its history</span><span class="zh">价差要对照持有成本和库存来判断，而不只是历史均值</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Source</span><span class="zh">来源</span></span><span class="en">What pays has an economic source — often a risk premium</span><span class="zh">能赚钱的都有经济来源，常常是风险溢价</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Execution</span><span class="zh">执行</span></span><span class="en">Two legs in, two out: a few ticks of slippage decide the trade</span><span class="zh">开平各两腿，几跳滑点就决定盈亏</span></span></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="mm-branch" style="--c: var(--b3)">
+          <div class="mm-node"><span class="en">Holiday effects</span><span class="zh">节假日效应</span></div>
+          <ul class="mm-branches mm-sub">
+            <li class="mm-branch" style="--c: var(--l0)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Foundation</span><span class="zh">基础</span></span><span class="nm"><span class="en">Data and events</span><span class="zh">数据与事件</span></span><span class="qq"><span class="en">Can every number be trusted?</span><span class="zh">每个数字都可信吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Prices</span><span class="zh">行情</span></span><span class="en">Index, ETF and contract-level futures data; dividends and splits adjusted by hand</span><span class="zh">指数、ETF、逐合约期货日线；自行处理分红与折算</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Events</span><span class="zh">事件</span></span><span class="en">7 holiday types, ~70 events per index, 11 Spring Festivals</span><span class="zh">7 类节日，每个指数约 70 次，春节 11 次</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Windows</span><span class="zh">窗口</span></span><span class="en">Fixed before looking at any returns</span><span class="zh">在看收益之前就固定</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l1)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 1</span><span class="zh">第一层</span></span><span class="nm"><span class="en">Where is the effect?</span><span class="zh">效应在哪里</span></span><span class="qq"><span class="en">Does it survive controls?</span><span class="zh">控制日历和风险后还在吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Event study</span><span class="zh">事件研究</span></span><span class="en">About +0.6–0.7% per trade vs. ordinary days, very uneven across holidays</span><span class="zh">相对普通交易日每次约 +0.6%–0.7%，节日之间差别很大</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Model</span><span class="zh">模型</span></span><span class="en">ARMA-GARCH and GARCH-M with calendar controls</span><span class="zh">ARMA-GARCH 与 GARCH-M，控制星期和月末效应</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Finding</span><span class="zh">发现</span></span><span class="en">Strongest in small caps, after the Spring Festival reopening</span><span class="zh">小盘最强，集中在春节复市之后</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l2)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 2</span><span class="zh">第二层</span></span><span class="nm"><span class="en">Tradable backtest</span><span class="zh">可交易回测</span></span><span class="qq"><span class="en">Can it be traded?</span><span class="zh">扣成本后能交易吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Spring Festival</span><span class="zh">春节</span></span><span class="en">CSI 500 ETF: 4.2% net per trade, 11 trades, 82% wins</span><span class="zh">中证500 ETF：每次净赚 4.2%，11 次，胜率 82%</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Efficiency</span><span class="zh">效率</span></span><span class="en">Invested ~25% of the time; Sharpe ~2× random timing</span><span class="zh">约四分之一时间持仓，夏普约为随机择时的两倍</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Risk</span><span class="zh">风控</span></span><span class="en">GARCH sizing: max drawdown ~20% → ~10%</span><span class="zh">GARCH 控仓：最大回撤约 20% → 10%</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l3)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 3</span><span class="zh">第三层</span></span><span class="nm"><span class="en">Beyond market direction</span><span class="zh">剥离市场方向</span></span><span class="qq"><span class="en">Is it a closure premium, or a size effect?</span><span class="zh">是休市补偿，还是规模效应？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Long closures</span><span class="zh">长假</span></span><span class="en">Hong Kong and Taiwan show no general closure premium</span><span class="zh">港股、台股检验：不是普遍的休市补偿</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Size spread</span><span class="zh">规模价差</span></span><span class="en">Long CSI 1000 / short β × CSI 300: 10 of 11 years positive, 3.4% average</span><span class="zh">多中证1000、空 β 倍沪深300：11 年 10 年为正，平均 3.4%</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Trades</span><span class="zh">交易</span></span><span class="en">ETF long, IF short: 8 of 8 profitable after costs (2019–2026)</span><span class="zh">ETF 多头加 IF 空头：2019–2026 年 8 次全部盈利</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l6)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Conclusion</span><span class="zh">结论</span></span><span class="nm"><span class="en">What holds up</span><span class="zh">最终结论</span></span><span class="qq"><span class="en">What is left?</span><span class="zh">最后留下了什么？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Effect</span><span class="zh">效应</span></span><span class="en">The post-Spring-Festival premium of small over large caps</span><span class="zh">春节后小盘相对大盘的超额最稳健</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Next</span><span class="zh">下一步</span></span><span class="en">Rules frozen; forward test from the 2027 Spring Festival</span><span class="zh">规则已冻结，2027 年春节起做前瞻检验</span></span></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">Commodity cross-sectional factors: the storyline</span><span class="zh">商品期货截面因子：研究主线</span></p>
+      <p class="flow-lead"><span class="en">Each layer of the mind map answers the question the previous one left open. Exact parameters are left out on purpose.</span><span class="zh">思维导图里的每一层，都在回答上一层留下的问题。具体参数有意不公开。</span></p>
+      <div class="card flow-card">
+        <ol class="flow-chain">
+          <li><span class="n">1</span><span><span class="en">Overseas, skewness, momentum and carry are priced across commodities. Does that hold in China — and is skewness a signal of its own?</span><span class="zh">海外文献里，偏度、动量、期限结构在商品截面上都有效。中国是否成立？偏度是不是一个独立的信号？</span></span></li>
+          <li><span class="n">2</span><span><span class="en">First make the data unable to cheat: returns inside each contract, and a universe rebuilt from what was known each day.</span><span class="zh">先让数据“不会作弊”：收益在单个合约内部计算，品种池每天只用当时已知的信息重建。</span></span></li>
+          <li><span class="n">3</span><span><span class="en">Give every factor an economic story, then the same tests: rank IC, overlap-robust t-statistics, multiple-testing correction.</span><span class="zh">每个因子先有经济逻辑，再接受同样的检验：Rank IC、考虑重叠的 t 值、多重检验校正。</span></span></li>
+          <li><span class="n">4</span><span><span class="en">Check skewness against the other factors, then trade it in a market-neutral, whole-contract account after costs.</span><span class="zh">检验偏度在控制其他因子后是否仍然有效，再放进市场中性、整数手数、扣成本的账户里交易。</span></span></li>
+          <li><span class="n">5</span><span><span class="en">Stress tests found the biggest lever: matching rebalancing to the signal's horizon lifted net Sharpe from 0.54 to 0.72.</span><span class="zh">压力测试找到了最大的改进：让调仓频率匹配信号的时间尺度，扣成本夏普由 0.54 升至 0.72。</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">Calendar-spread arbitrage: the storyline</span><span class="zh">跨期套利：研究主线</span></p>
+      <p class="flow-lead"><span class="en">Each layer of the mind map answers the question the previous one left open — from a statistical spread to the economics that decides whether a deviation comes back. Exact parameters are left out on purpose.</span><span class="zh">思维导图里的每一层，都在回答上一层留下的问题：从一条统计意义上的价差，走到决定偏离能否回来的经济结构。具体参数有意不公开。</span></p>
+      <div class="card flow-card">
+        <ol class="flow-chain">
+          <li><span class="n">1</span><span><span class="en">Cost of carry says a far-month premium is capped but a near-month premium is not — so how should a spread's fair level be defined?</span><span class="zh">持有成本理论说远月升水有上限、近月升水没有。那么价差的合理水平应该怎么定义？</span></span></li>
+          <li><span class="n">2</span><span><span class="en">Rebar first: test stationarity and seasonality, then let the fair level drift with a Kalman-filtered time-varying mean.</span><span class="zh">先从螺纹钢开始：检验平稳性和季节性，再用卡尔曼滤波估计可以漂移的时变均值。</span></span></li>
+          <li><span class="n">3</span><span><span class="en">Scaled to 8 commodities with risk-balanced sizing: Sharpe 0.86, 0.76 after fees.</span><span class="zh">按风险均衡扩展到 8 个品种：夏普 0.86，扣手续费后 0.76。</span></span></li>
+          <li><span class="n">4</span><span><span class="en">Diagnosis by economic anchor: reversion pays where the anchor is moderate and deviations are temporary.</span><span class="zh">按经济锚诊断：锚强度适中、偏离是临时性的品种，回归才有利润。</span></span></li>
+          <li><span class="n">5</span><span><span class="en">Pricing the anchor explicitly in index futures showed that part of the discount is a persistent hedging-pressure premium, not a deviation that reverts.</span><span class="zh">在股指期货上直接算出公允价差，发现贴水里有一部分是持续的对冲压力溢价，而不是会回归的偏离。</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">Holiday effects: the storyline</span><span class="zh">节假日效应：研究主线</span></p>
+      <p class="flow-lead"><span class="en">Each layer of the mind map answers the question the previous one left open — from a broad calendar anomaly down to one tradable, market-neutral spread.</span><span class="zh">思维导图里的每一层，都在回答上一层留下的问题：从一个宽泛的日历异象，一路收窄到一个可交易的市场中性价差。</span></p>
+      <div class="card flow-card">
+        <ol class="flow-chain">
+          <li><span class="n">1</span><span><span class="en">Is there a holiday effect at all? Pooled across seven holidays it is modest and uneven.</span><span class="zh">节日效应存在吗？七类节日合并后幅度不大，而且节日之间差别很大。</span></span></li>
+          <li><span class="n">2</span><span><span class="en">A model with calendar and risk controls points to one place: the Spring Festival, in small and mid caps.</span><span class="zh">加入日历和风险控制的模型指向同一处：春节前后的中小盘。</span></span></li>
+          <li><span class="n">3</span><span><span class="en">Traded with real ETFs after costs, the calendar strategy works, and GARCH sizing halves the drawdown.</span><span class="zh">用真实 ETF 扣成本交易，日历策略可行；GARCH 控仓把回撤减半。</span></span></li>
+          <li><span class="n">4</span><span><span class="en">Do longer closures earn more? Hong Kong and Taiwan show it is not a general closure premium.</span><span class="zh">休市越长收益越高吗？港股、台股的检验说明这不是普遍的休市补偿。</span></span></li>
+          <li><span class="n">5</span><span><span class="en">Stripping out market direction leaves a robust Spring Festival size spread: 10 of 11 years positive, 8 of 8 trades profitable.</span><span class="zh">剥离市场方向后，剩下一个稳健的春节规模价差：11 年中 10 年为正，8 次交易全部盈利。</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap stack">
+      <p class="section-title"><span class="en">Details</span><span class="zh">详细说明</span></p>
+      <article class="card proj-detail" style="--c: var(--b1)">
+        <h3><span class="en">Commodity cross-sectional factors</span><span class="zh">商品期货截面因子</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Source</span><span class="zh">数据来源</span></div><div class="fv"><span class="en">Exchange daily data (SHFE, INE, CZCE); Sina for DCE and GFEX products</span><span class="zh">交易所官方日行情（上期所、能源中心、郑商所）；大商所、广期所品种用新浪数据补充</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily data; weekly rebalancing (monthly variant tested)</span><span class="zh">日频数据；每周调仓（另测月度调仓）</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">71 commodity futures products, 6,043 delivery contracts</span><span class="zh">71 个商品期货品种，6,043 个交割合约</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">29–60 eligible products per day, about 50 on average</span><span class="zh">每天 29–60 个合格品种，平均约 50 个</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Period</span><span class="zh">区间</span></div><div class="fv"><span class="en">Evaluation 2021-01 – 2025-06</span><span class="zh">评估期 2021-01 至 2025-06</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Question</span><span class="zh">研究问题</span></dt>
+          <dd><span class="en">Does negative return skewness predict which China commodity futures outperform others, independently of momentum, reversal and term structure — and does it survive realistic trading constraints?</span><span class="zh">在中国商品期货上，负偏度能否预测品种之间的相对收益？它是否独立于动量、反转和期限结构？在真实交易约束下能否赚钱？</span></dd>
+          <dt><span class="en">Data</span><span class="zh">数据</span></dt>
+          <dd><span class="en">About 1.3M contract-day records across 6,043 delivery contracts and 71 products. Returns are computed inside each contract rather than on a spliced main-contract series, so roll jumps are never counted as returns; volume and open-interest conventions are unified across the 2020 rule change. The tradable universe is rebuilt each day from information known at the time, screened by maturity, turnover and open interest, and executed only in the next session — about 50 eligible products per day.</span><span class="zh">约 130 万条合约日记录，覆盖 6,043 个交割合约、71 个品种。收益在单个合约内部计算，不用主力连续合约，避免把换月时新旧合约的价差当成收益；统一 2020 年前后成交量、持仓量的单双边口径。可交易池每天只用当时已知的信息重建，按到期时间、成交额和持仓量筛选，并且下一个交易时段才执行；平均每天约 50 个合格品种。</span></dd>
+          <dt><span class="en">Factors</span><span class="zh">因子</span></dt>
+          <dd><span class="en">Negative skewness (speculators overpay for lottery-like, right-skewed contracts; hedging pressure), medium-term momentum, short-term reversal, and term structure (theory of storage). Each factor is ranked within the day's universe and converted to a z-score. I also replicated 34 cross-sectional factors from a futures-broker research report, 21 of them successfully.</span><span class="zh">负偏度（投机者偏爱可能暴涨的正偏度品种，左偏品种被低估，也与套保压力有关）、中期动量、短期反转、期限结构（储存理论）。每天在合格品种内排名并转成标准分。另外复现了一份期货公司研报中的 34 个截面因子，成功复现 21 个。</span></dd>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Daily cross-sectional Rank IC with t-statistics corrected for overlapping return windows; Fama–MacBeth regressions with all factors, volatility and sector dummies; residual IC; Holm correction. Portfolios go long the top group and short the bottom group with inverse-volatility weights, a shrunk covariance matrix, a volatility target and exposure limits; signals are combined by equal weights or by Ridge, refitted yearly on past data only.</span><span class="zh">每日截面 Rank IC，t 值针对收益区间重叠做调整；Fama–MacBeth 同时控制其他因子、波动率和板块；残差 IC；Holm 多重检验校正。组合做多排名靠前、做空排名靠后的品种，按波动率倒数分配权重，协方差做收缩，按目标波动缩放，并设总敞口、单品种、单板块上限；多因子用等权或 Ridge 合成，每年只用历史数据重估。</span></dd>
+          <dt><span class="en">Backtest</span><span class="zh">回测</span></dt>
+          <dd><span class="en">RMB 10M account in whole contracts, weekly rebalancing at the next open, orders capped by recent traded volume, a margin budget, roll costs on both legs, limit-locked days treated as untradable, and fees plus slippage on every fill.</span><span class="zh">1,000 万元账户，整数手数；每周在下一个开盘调仓；下单量受近期成交量约束；保证金占用设上限；换月时两腿都计成本；一字板和零成交日视为不能成交；每笔成交都计手续费和滑点。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">Over 2021-01 to 2025-06, net of costs, skewness was the strongest factor: IC 0.028, 2.58% a year, Sharpe 0.54. Because a slow skewness signal barely changes from week to week, moving to monthly rebalancing raised the net Sharpe to 0.72 (averaged over four staggered rebalance dates, all positive), and a rank buffer cut turnover from 34.8× to 29.4× NAV.</span><span class="zh">2021-01 至 2025-06，扣成本后负偏度是表现最好的因子：IC 0.028，年化 2.58%，夏普 0.54。偏度是慢信号，一周内几乎不变，改为月度调仓后扣成本夏普升至 0.72（4 个错开的调仓日平均，全部为正）；排名缓冲使换手由 34.8 倍降至 29.4 倍净值。</span></dd>
+          <dt><span class="en">Takeaway</span><span class="zh">结论</span></dt>
+          <dd><span class="en">The biggest lever was matching the rebalancing frequency to the signal's horizon. Cross-sectional factors like skewness work well as a diversifier next to time-series trend strategies.</span><span class="zh">最大的改进来自让调仓频率匹配信号的时间尺度。偏度这类截面因子适合作为时间序列趋势策略的分散化补充。</span></dd>
+        </dl>
+      </article>
+      <article class="card proj-detail" style="--c: var(--b2)">
+        <h3><span class="en">Calendar-spread arbitrage</span><span class="zh">跨期套利</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Data</span><span class="zh">数据</span></div><div class="fv"><span class="en">Contract-level daily futures prices for main and sub-main contracts</span><span class="zh">主力与次主力合约的逐合约日行情</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily</span><span class="zh">日频</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">Rebar first, then 8 commodities</span><span class="zh">先螺纹钢，后扩展到 8 个商品品种</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">8 commodity spreads</span><span class="zh">8 个品种的价差</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Question</span><span class="zh">研究问题</span></dt>
+          <dd><span class="en">Do spreads between the main and sub-main contracts of the same commodity fluctuate around a fair level, and do deviations revert reliably enough to trade after costs?</span><span class="zh">同一品种主力与次主力合约之间的价差，是否围绕某个合理水平波动？偏离之后能否稳定回归，扣成本后还能赚钱？</span></dd>
+          <dt><span class="en">Economics</span><span class="zh">经济逻辑</span></dt>
+          <dd><span class="en">Far minus near ≈ storage + financing + delivery cost − convenience yield. A far-month premium is capped by full carry (cash-and-carry arbitrage), while a near-month premium has no such cap when spot is scarce — so mean reversion is asymmetric and the two directions carry different risk.</span><span class="zh">远月 − 近月 ≈ 仓储 + 资金 + 交割成本 − 便利收益。远月升水不会超过满持有成本（可以买近卖远、接货储存来套利）；近月升水在现货紧缺时没有上限。所以价差回归是不对称的，正套和反套的风险性质完全不同。</span></dd>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Started with rebar: highly liquid, a clear January/May/October contract cycle and strong seasonality. Tested stationarity with ADF, studied monthly seasonality, and estimated the time-varying fair spread with a local-level state-space model and the Kalman filter, so the mean can drift after policy shocks. Trades open and close on Z-score bands computed from one-step-ahead predictions, which uses only past information.</span><span class="zh">从螺纹钢起步：流动性好，1、5、10 月合约结构清晰，季节性明显。用 ADF 检验平稳性，分析价差的月度季节性，再用状态空间模型（局部水平模型 + 卡尔曼滤波）估计时变的合理价差，让均值可以在政策冲击后漂移。按 Z-score 区间开平仓，Z-score 用一步预测计算，只用过去的信息。</span></dd>
+          <dt><span class="en">Execution</span><span class="zh">执行</span></dt>
+          <dd><span class="en">A full trade has four fills (two legs in, two legs out), and a spread trade typically earns only a few ticks, so slippage matters; exchange spread orders avoid leg risk.</span><span class="zh">一笔完整交易有 4 笔成交（开平各两腿），而价差交易单笔利润通常只有几个最小变动价位，所以滑点影响很大；用交易所套利指令可以避免一腿成交、一腿未成交的风险。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">Extended from rebar to 8 commodities with risk-balanced sizing: Sharpe 0.86, or 0.76 after fees.</span><span class="zh">由螺纹钢扩展到 8 个品种，各价差按风险均衡分配：夏普 0.86，扣手续费后 0.76。</span></dd>
+          <dt><span class="en">Diagnosis</span><span class="zh">诊断</span></dt>
+          <dd><span class="en">Diagnosing each product by how strongly carry economics anchors its spread helped explain the differences across products: rebar's anchor was too weak, gold's too strong, and copper/aluminum sat in between with the best gross returns.</span><span class="zh">按价差经济锚的强弱分品种诊断，有助于解释各品种表现的差异：螺纹的锚太弱，黄金的锚过强，铜铝居中，毛收益最好。</span></dd>
+          <dt><span class="en">Fair value</span><span class="zh">公允价差</span></dt>
+          <dd><span class="en">For index futures the anchor can be computed directly from financing cost and expected dividends. Once the predictable dividend seasonality is removed, what remains is largely a persistent discount driven by hedging demand — a risk premium rather than a deviation that reverts.</span><span class="zh">股指期货的锚可以由资金成本和预期分红直接算出。扣掉可预测的分红季节性之后，剩下的主要是对冲需求造成的持续贴水：它是风险溢价，而不是会回归的偏离。</span></dd>
+          <dt><span class="en">Takeaway</span><span class="zh">结论</span></dt>
+          <dd><span class="en">A spread should be judged against an economic fair value — carry and inventories — not just its own history, and the long-carry and short-carry directions deserve separate risk budgets.</span><span class="zh">合理价差应该由经济结构（持有成本、库存）决定，而不只是历史均值；正套和反套应分开评估、分开设风险预算。</span></dd>
+        </dl>
+      </article>
+      <article class="card proj-detail" style="--c: var(--b3)">
+        <h3><span class="en">Holiday effects in A-share indices</span><span class="zh">A 股宽基指数的节假日效应</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Data</span><span class="zh">数据</span></div><div class="fv"><span class="en">Daily index and ETF prices adjusted for dividends and share splits; exchange trading calendar cross-checked with a holiday calendar</span><span class="zh">指数与 ETF 日行情（处理分红和份额折算）；交易所交易日历与节假日库交叉核对</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily; event windows before and after each holiday</span><span class="zh">日频；节前、节后的事件窗口</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">CSI 300, SSE Composite, CSI 500, CSI 1000, Wind All A; ETFs 510300, 510500, 512100; IF futures</span><span class="zh">沪深300、上证指数、中证500、中证1000、万得全A；ETF 510300、510500、512100；IF 期货</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">7 holiday types; about 70 holiday events per index, including 11 Spring Festivals</span><span class="zh">7 类节日；每个指数约 70 个节日事件，其中春节 11 次</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Period</span><span class="zh">区间</span></div><div class="fv"><span class="en">2015-01 – 2025-09; size spread trades 2019–2026</span><span class="zh">2015-01 至 2025-09；规模价差交易 2019–2026</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Question</span><span class="zh">研究问题</span></dt>
+          <dd><span class="en">Do A-share broad indices earn abnormal returns around Chinese public holidays after controlling for other calendar effects and for risk — and can the effect be traded?</span><span class="zh">中国法定节假日前后，A 股宽基指数是否有异常收益？控制其他日历效应和风险之后是否仍然存在？能否变成可交易的策略？</span></dd>
+          <dt><span class="en">Data</span><span class="zh">数据</span></dt>
+          <dd><span class="en">Seven holiday types (New Year, Spring Festival, Qingming, Labour Day, Dragon Boat, Mid-Autumn, National Day) on large-, mid- and small-cap and all-market indices, 2015–2025. The last session before a closure is −1 and the first after is +1; the main event windows were fixed before looking at returns, with other lengths as sensitivity checks. The trading calendar was cross-checked against exchange and holiday calendars.</span><span class="zh">七类节日（元旦、春节、清明、劳动节、端午、中秋、国庆），覆盖大盘、中小盘和全市场宽基指数，2015–2025 年。休市前最后一个交易日记为 −1，恢复交易第一天记为 +1；节前、节后的主窗口在看收益之前就固定，其他窗口长度做敏感性分析。交易日历与交易所日历、节假日库交叉核对。</span></dd>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">ARMA(1,1)-GARCH(1,1) with Student-t errors: ARMA absorbs autocorrelation, GARCH captures volatility clustering and fat tails. The mean equation adds pre- and post-holiday dummies plus day-of-week and turn-of-month controls, so other calendar effects are not credited to holidays. GARCH-in-Mean adds conditional volatility to the mean equation to test whether holiday returns are just compensation for higher risk. Results were cross-checked with OLS and a year-block wild bootstrap.</span><span class="zh">ARMA(1,1)-GARCH(1,1)，残差用 Student-t 分布：ARMA 吸收收益自相关，GARCH 刻画波动聚集和厚尾。均值方程加入节前、节后虚拟变量，以及星期和月末月初控制变量，避免把其他日历效应算到节日头上。GARCH-M 在均值方程中加入条件波动，检验节日高收益是否只是对更高风险的补偿。并用 OLS 加按年份的 wild bootstrap 交叉验证。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">Post-holiday coefficients were larger for small and mid caps (CSI 1000 about +0.27 pp per day), and the Spring Festival in small/mid caps was the strongest effect. Traded with ETFs after dividends, splits and 5 bp per-side costs (2015–2025), buying before the Spring Festival and selling after it earned 4.2% net per trade on the CSI 500 ETF (11 trades, 82% wins). Sizing positions to a 10% volatility target with a GARCH forecast cut the max drawdown from about 20% to 10%.</span><span class="zh">节后系数在中小盘上更大（中证1000 约每天 +0.27 个百分点），春节前后的中小盘效应最强。用 ETF 实际交易（处理分红和份额折算，单边成本 5 bp，2015–2025）：节前买入、节后卖出，中证500 ETF 春节交易平均净收益 4.2%（11 次，胜率 82%）。用 GARCH 预测波动、按 10% 目标波动控仓，使最大回撤由约 20% 降至约 10%。</span></dd>
+          <dt><span class="en">Size spread</span><span class="zh">规模价差</span></dt>
+          <dd><span class="en">Because the Spring Festival effect concentrates in small caps, I tested a market-neutral version: after the holiday, long CSI 1000 and short β × CSI 300. It was positive in 10 of 11 years with 3.4% average excess return, and none of 5,000 randomly dated placebo windows matched it; implemented with an ETF and short IF futures, all 8 trades in 2019–2026 were profitable after costs.</span><span class="zh">春节效应集中在小盘，所以进一步检验市场中性版本：春节后多中证1000、空 β 倍沪深300。11 年中 10 年为正，平均超额 3.4%；5,000 次随机日期的安慰剂检验中没有一次达到实际值；用 ETF 加 IF 空头实现，2019–2026 年 8 次交易扣成本后全部盈利。</span></dd>
+          <dt><span class="en">Takeaway</span><span class="zh">结论</span></dt>
+          <dd><span class="en">The most robust and tradable part is the post-Spring-Festival premium of small caps over large caps. The rules are now frozen for a forward test starting with the 2027 Spring Festival.</span><span class="zh">最稳健、最能落地交易的部分是春节后小盘相对大盘的超额。规则已经冻结，从 2027 年春节开始做前瞻检验。</span></dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=20261203-exp9"></script>
+</body>
+</html>

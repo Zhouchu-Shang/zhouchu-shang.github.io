@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuantRoad · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — Quantitative Research Intern at Shanghai QuantRoad Private Fund Management: mind map and details.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261203-exp9">
+</head>
+<body data-title-en="QuantRoad" data-title-zh="骞瑞私募">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html" class="active" aria-current="page"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <a class="back-link" href="experience.html"><span class="en">← All experience</span><span class="zh">← 返回实习经历</span></a>
+      <h1><span class="en">Shanghai QuantRoad Private Fund Management</span><span class="zh">上海骞瑞私募基金管理有限公司</span></h1>
+      <p><span class="en">Quantitative Research Intern · Shanghai · Jun. 2024 – Oct. 2024 · Quantitative market-neutral fund, AUM under US$0.7B</span><span class="zh">量化研究实习生 · 上海 · 2024.06 – 2024.10</span></p>
+      <p class="intro"><span class="en">Three pieces of work: machine-learning models that predict which ETF options are rich or cheap and a delta-hedged short-volatility product built on them; replication of sell-side fundamental factors; and the data pipelines behind the firm's A-share research database, extended into a point-in-time design.</span><span class="zh">三部分工作：用机器学习预测哪些 ETF 期权偏贵或偏便宜，并据此构建 Delta 对冲的卖方波动率产品；复现卖方基本面因子；以及公司 A 股研究数据库背后的数据流程，并扩展为时点正确的设计。</span></p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">Mind map</span><span class="zh">思维导图</span></p>
+      <div class="card mm-card">
+        <div class="mm" role="group" aria-label="Mind map">
+          <div class="mm-root">
+            <div class="co"><span class="en">QuantRoad</span><span class="zh">骞瑞私募</span></div>
+            <div class="meta"><span class="en">Quantitative Research Intern</span><span class="zh">量化研究实习生</span><br><span class="en">Jun. 2024 – Oct. 2024</span><span class="zh">2024.06 – 2024.10</span></div>
+          </div>
+          <ul class="mm-branches">
+        <li class="mm-branch" style="--c: var(--b1)">
+          <div class="mm-node"><span class="en">Option return prediction</span><span class="zh">期权收益预测</span></div>
+          <ul class="mm-leaves">
+            <li><span class="leaf"><span class="k"><span class="en">Features</span><span class="zh">特征</span></span><span class="en">Moneyness, maturity, implied vs. realized volatility, Delta, theta</span><span class="zh">价值度、剩余期限、隐含与实现波动率、Delta、Theta</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Models</span><span class="zh">模型</span></span><span class="en">Ridge, trees, random forest, GBDT, neural nets; ensemble</span><span class="zh">Ridge、决策树、随机森林、GBDT、神经网络；集成</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Target</span><span class="zh">目标</span></span><span class="en">Delta-hedged 5-day returns: Rank IC 0.038 → 0.088</span><span class="zh">Delta 对冲后 5 日收益：Rank IC 由 0.038 升至 0.088</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Long–short</span><span class="zh">多空</span></span><span class="en">Ensemble decile long–short: net Sharpe 1.09</span><span class="zh">集成模型十分组多空：扣成本夏普 1.09</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Product</span><span class="zh">产品</span></span><span class="en">ML selection beat naive short volatility by 7.8%/yr held out (t = 3.89)</span><span class="zh">模型选约的卖方波动率组合留出期年化多赚 7.8%（t = 3.89）</span></span></li>
+          </ul>
+        </li>
+        <li class="mm-branch" style="--c: var(--b2)">
+          <div class="mm-node"><span class="en">Fundamental equity selection</span><span class="zh">基本面选股</span></div>
+          <ul class="mm-leaves">
+            <li><span class="leaf"><span class="k"><span class="en">Factors</span><span class="zh">因子</span></span><span class="en">20+ sell-side valuation and profitability factors in Julia and Python</span><span class="zh">用 Julia 与 Python 复现 20 余个卖方估值与盈利因子</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Screens</span><span class="zh">筛选</span></span><span class="en">Removed suspended, ST and illiquid names</span><span class="zh">剔除停牌、ST 与流动性不足个股</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Evaluation</span><span class="zh">评估</span></span><span class="en">Cross-sectional sorts and long–short backtests</span><span class="zh">截面分组与多空回测</span></span></li>
+          </ul>
+        </li>
+        <li class="mm-branch" style="--c: var(--b3)">
+          <div class="mm-node"><span class="en">Research database</span><span class="zh">研究数据库</span></div>
+          <ul class="mm-leaves">
+            <li><span class="leaf"><span class="k"><span class="en">Pipeline</span><span class="zh">流程</span></span><span class="en">Configurable SQL incremental updates over 30+ source tables</span><span class="zh">覆盖 30 余张源表的可配置 SQL 增量更新</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Design</span><span class="zh">设计</span></span><span class="en">Bitemporal versions, as-of queries, versioned price adjustments</span><span class="zh">双时态版本、时点查询、版本化复权</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Evidence</span><span class="zh">证据</span></span><span class="en">Incremental forward-adjusted prices create fake returns up to 251%</span><span class="zh">增量维护的前复权表产生最高 251% 的虚假收益</span></span></li>
+            <li><span class="leaf"><span class="k"><span class="en">Checks</span><span class="zh">核验</span></span><span class="en">98 correctness checks passed</span><span class="zh">通过 98 项正确性核验</span></span></li>
+          </ul>
+        </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap stack">
+      <p class="section-title"><span class="en">Details</span><span class="zh">详细说明</span></p>
+      <article class="card proj-detail" style="--c: var(--b1)">
+        <h3><span class="en">Option return prediction</span><span class="zh">期权收益预测</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Source</span><span class="zh">数据来源</span></div><div class="fv"><span class="en">SSE option risk indicators; Sina option and ETF prices; CSI total-return indices; government bond yields (via AkShare)</span><span class="zh">上交所期权风险指标；新浪期权与 ETF 行情；中证全收益指数；国债收益率（通过 AkShare 获取）</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily; 5-day prediction horizon, weekly rebalancing</span><span class="zh">日频；预测未来 5 日，每周调仓</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">SSE 50ETF and 300ETF options; underlying ETFs 510050 and 510300</span><span class="zh">上交所 50ETF、300ETF 期权；标的 ETF 510050、510300</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">8,045 option contracts; about 217,000 contract-days, around 76 contracts a day</span><span class="zh">8,045 个期权合约；约 21.7 万个合约日，平均每天约 76 个合约</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Period</span><span class="zh">区间</span></div><div class="fv"><span class="en">2015-02 – 2026-11; validation 2019–2022, held out from 2023</span><span class="zh">2015-02 至 2026-11；验证期 2019–2022，2023 年起为留出期</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Question</span><span class="zh">研究问题</span></dt>
+          <dd><span class="en">Can contract characteristics tell which SSE 50ETF and 300ETF options are rich or cheap, and can that be turned into a short-volatility product that beats selling everything?</span><span class="zh">期权合约的特征能否判断上交所 50ETF、300ETF 期权哪些偏贵、哪些偏便宜？能否据此做出优于全部卖出的卖方波动率产品？</span></dd>
+          <dt><span class="en">Data</span><span class="zh">数据</span></dt>
+          <dd><span class="en">Contract-level daily data for SSE 50ETF and 300ETF options from 2015, with underlying ETFs, total-return indices, risk indicators (implied volatility and Greeks) and interest rates; about 217,000 contract-days in the modelling panel.</span><span class="zh">上交所 50ETF、300ETF 期权自 2015 年起的逐合约日数据，以及标的 ETF、全收益指数、风险指标（隐含波动率和希腊字母）和利率；建模面板约 21.7 万个合约日。</span></dd>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Features include moneyness, maturity, implied volatility relative to realized volatility, the term structure, Delta and theta. Models: Ridge, decision tree, random forest, GBDT and a neural network (ensembled over three seeds), with fixed hyperparameters, expanding-window training, yearly refits and a purge gap; 2019–2022 is the validation period and 2023 onward is held out. Neural networks beat decision trees on raw returns (Rank IC 0.06 vs. 0.04). The key change was the target: replacing raw returns with 5-day delta-hedged returns (re-hedged daily, as a share of the premium) strips out the direction of the underlying, which raised the GBDT Rank IC from 0.038 to 0.088.</span><span class="zh">特征包括价值度、剩余期限、隐含波动率相对实现波动率、期限结构、Delta 和 Theta。模型：Ridge、决策树、随机森林、GBDT 和神经网络（3 个随机种子集成），超参数事先固定，扩展窗口训练、逐年重训并留净化间隔；2019–2022 年为验证期，2023 年起为留出期。以原始收益为目标时，神经网络优于决策树（Rank IC 0.06 对 0.04）。关键改进是换目标：用 Delta 对冲后的 5 日收益（每日再对冲，占权利金比例）替代原始收益，剔除标的涨跌方向的影响，GBDT 的 Rank IC 由 0.038 升至 0.088。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">The ensemble's decile long–short portfolio, delta-hedged and rebalanced weekly, reached a net Sharpe of 1.09 (1.90 gross). The product sells only the 30% of liquid, near-month, slightly out-of-the-money options the model rates most expensive, hedges Delta daily and sizes capital by exchange margin: it beat naively selling all such options by 7.8% a year in the held-out period (t = 3.89). The most important features were theta relative to price, 20-day realized volatility, moneyness and the implied-minus-realized volatility gap.</span><span class="zh">集成模型的十分组多空组合（Delta 对冲、每周调仓）扣成本夏普 1.09（未扣成本 1.90）。产品只在流动性好的近月、轻度虚值合约里卖出模型认为最贵的 30%，每日对冲 Delta，按交易所保证金计算资本：留出期相对全部卖出年化多赚 7.8%（t = 3.89）。最重要的特征是 Theta 相对价格、20 日实现波动率、价值度，以及隐含与实现波动率之差。</span></dd>
+          <dt><span class="en">Takeaway</span><span class="zh">结论</span></dt>
+          <dd><span class="en">For options, choosing the right target matters more than choosing the model: removing the underlying's direction is what made the signal usable.</span><span class="zh">对期权来说，选对预测目标比选模型更重要：剔除标的涨跌方向之后，信号才真正可用。</span></dd>
+        </dl>
+      </article>
+      <article class="card proj-detail" style="--c: var(--b2)">
+        <h3><span class="en">Fundamental equity selection</span><span class="zh">基本面选股</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">A-shares after removing suspended, ST and illiquid names</span><span class="zh">剔除停牌、ST 与流动性不足后的 A 股</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">20+ valuation and profitability factors</span><span class="zh">20 余个估值与盈利因子</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Tools</span><span class="zh">工具</span></div><div class="fv"><span class="en">Julia, Python</span><span class="zh">Julia、Python</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Replicated 20+ valuation and profitability factors from sell-side research reports in Julia and Python, applied investability screens (suspended, ST and illiquid names removed), and evaluated each factor with cross-sectional quintile sorts and long–short backtests.</span><span class="zh">用 Julia 与 Python 复现卖方研报中 20 余个估值与盈利因子，剔除停牌、ST 与流动性不足的个股，再用截面分组和多空回测评估每个因子的选股效果。</span></dd>
+        </dl>
+      </article>
+      <article class="card proj-detail" style="--c: var(--b3)">
+        <h3><span class="en">Research data infrastructure</span><span class="zh">研究数据基础设施</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Source</span><span class="zh">数据来源</span></div><div class="fv"><span class="en">30+ source tables feeding the firm's A-share research database</span><span class="zh">公司 A 股研究数据库的 30 余张源表</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Data</span><span class="zh">数据</span></div><div class="fv"><span class="en">Prototype verified on real daily prices of CSI 300, CSI 500 and CSI 1000 ETFs, plus constructed test cases</span><span class="zh">原型在沪深300、中证500、中证1000 ETF 的真实日行情和人工构造的测试用例上核验</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily</span><span class="zh">日频</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Period</span><span class="zh">区间</span></div><div class="fv"><span class="en">ETF data 2012–2026</span><span class="zh">ETF 数据 2012–2026</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Tools</span><span class="zh">工具</span></div><div class="fv"><span class="en">SQL; prototype in SQLite and Python</span><span class="zh">SQL；原型用 SQLite 与 Python 实现</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Pipelines</span><span class="zh">数据流程</span></dt>
+          <dd><span class="en">Maintained configurable SQL pipelines over 30+ source tables that detect new and changed source records and incrementally update the firm's A-share research database.</span><span class="zh">维护覆盖 30 余张源表的可配置 SQL 增量更新流程，识别新增和变更的源记录，持续更新公司的 A 股研究数据库。</span></dd>
+          <dt><span class="en">Question</span><span class="zh">研究问题</span></dt>
+          <dd><span class="en">A research database should let every backtest use only the data that was actually available at the time, and make every result reproducible. Data breaks research in three ways: it is incomplete or late, it leaks the future, or it cannot be trusted or reproduced.</span><span class="zh">研究数据库的目标是让每一次回测只用当时真正能拿到的数据，并且结果可以追溯和重现。数据会以三种方式让研究出错：不完整或不及时、包含未来信息、不可信或不可复现。</span></dd>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Extended the pipelines into a point-in-time prototype: change capture with periodic hash reconciliation, append-only bitemporal version storage, as-of queries, versioned corporate-action and adjustment factors, quality checks with a quarantine area, atomic commits, and a dependency graph with versioned caches for derived data. 98 correctness checks passed.</span><span class="zh">把数据流程扩展为时点正确的原型：变更捕获加定期哈希全量对账、只追加的双时态版本存储、按时点查询、版本化的公司行为与复权因子、带隔离区的质量校验、原子提交，以及带版本化缓存的派生数据依赖图。共通过 98 项正确性核验。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">On real ETF data (2012–2026), an incrementally maintained forward-adjusted price table creates a fake daily return on every dividend or share split — up to 251% (CSI 500 ETF, 2015) — and corrupts 20-day momentum for 260, 120 and 60 trading days across three ETFs, flipping its sign on 53 of those days. Storing raw prices with versioned adjustment factors and adjusting at read time is stable: a new dividend touches only 2.6% of derived rows instead of rewriting the whole history. Two common incremental-capture bugs were reproduced and fixed: strict-greater-than paging lost 7 of 12 records sharing a timestamp, and late backfills were only recovered by hash reconciliation.</span><span class="zh">在真实 ETF 数据（2012–2026）上：增量维护的前复权表会在每次分红或份额折算日产生一个虚假日收益，最大误差 251%（中证500 ETF，2015 年），并让三只 ETF 的 20 日动量分别有 260、120、60 个交易日出错，其中 53 天方向相反。正确做法是保存原始价格和按公开时间版本化的复权因子、读取时再计算：新增一次分红只影响 2.6% 的派生数据，而不是改写整段历史。还复现并修复了增量捕获的两个常见漏洞：按时间戳“严格大于”分页时，12 条同一时间戳的记录丢了 7 条；迟到的回填记录只有靠哈希对账才能补回。</span></dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=20261203-exp9"></script>
+</body>
+</html>

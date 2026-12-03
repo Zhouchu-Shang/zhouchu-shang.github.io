@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — independent research projects and competitions: multi-asset futures trend, Taiwan TX dividend-adjusted basis, Citi Cup FX risk signals.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261201-layout">
+</head>
+<body data-title-en="Projects" data-title-zh="项目经历">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html" class="active" aria-current="page"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <h1><span class="en">Projects</span><span class="zh">项目经历</span></h1>
+      <p>
+        <span class="en">Independent research and competitions. Every project follows the same three rules:</span>
+        <span class="zh">独立研究与竞赛。每个项目都遵守三条规则：</span>
+      </p>
+      <div class="principles">
+        <div class="principle">
+          <h3><span class="en">Plan before data</span><span class="zh">先写计划，再看数据</span></h3>
+          <p><span class="en">Hypotheses, tests and train/test splits are written down before any signal is computed.</span><span class="zh">假设、检验方法和设计期 / 检验期划分，都在计算任何信号之前写好。</span></p>
+        </div>
+        <div class="principle">
+          <h3><span class="en">Point-in-time data</span><span class="zh">只用当时可得的数据</span></h3>
+          <p><span class="en">Universes, fundamentals and price adjustments are rebuilt as they were known on each date.</span><span class="zh">股票池、财报和复权价格都按每个历史时点实际可得的版本重建，避免前视。</span></p>
+        </div>
+        <div class="principle">
+          <h3><span class="en">Validate out of sample</span><span class="zh">样本外验证</span></h3>
+          <p><span class="en">Strategies are judged on held-out periods and forward data they never saw during design.</span><span class="zh">策略以设计时从未使用过的留出期和前瞻数据来检验。</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap stack">
+      <article class="card">
+        <div class="entry-head">
+          <h3><span class="en">Multi-Asset Futures Trend System</span><span class="zh">多资产期货趋势策略</span></h3>
+          <span class="when"><span class="en">Jan. 2026 – Present</span><span class="zh">2026.01 – 至今</span></span>
+        </div>
+        <p class="entry-sub"><span class="en">Researcher &amp; developer<span class="dot">·</span>New York</span><span class="zh">研究与开发<span class="dot">·</span>纽约</span></p>
+        <div class="metrics">
+          <span class="metric"><span class="en">Net Sharpe 0.88, 2011–2025 (t = 3.3)</span><span class="zh">2011–2025 扣成本夏普 0.88（t = 3.3）</span></span>
+          <span class="metric"><span class="en">Held-out 2018–2025: 0.63</span><span class="zh">2018–2025 留出期：0.63</span></span>
+          <span class="metric"><span class="en">Forward test: Sharpe 1.20, MDD 7.2%</span><span class="zh">前瞻检验：夏普 1.20，回撤 7.2%</span></span>
+        </div>
+        <ul class="points">
+          <li class="en"><b>Strategy design.</b> Time-series trend signals (1/3/12-month) on 85 China futures plus Taiwan index futures, with volatility targeting and risk parity across 8 sectors.</li>
+          <li class="zh"><b>策略设计：</b>在 85 个中国期货品种和台指期上构建 1、3、12 个月时序趋势信号，按波动率定仓并在 8 个板块间做风险平价。</li>
+          <li class="en"><b>Portfolio construction.</b> Sized each market by EWMA volatility (30-day half-life), equalized risk across sectors and scaled the book to 10% target volatility. Weekly rebalancing halved turnover (64× → 30× NAV) and cost drag (1.7% → 1.0%). Gained 8.8% in the 2015 crash and 6.6% in the 2020 sell-off.</li>
+          <li class="zh"><b>组合构建：</b>按指数加权波动率（半衰期 30 天）为各品种定仓，板块间风险均等，整体缩放至 10% 目标波动；周度调仓使换手由 64 倍降至 30 倍净值、成本拖累由 1.7% 降至 1.0%；2015 年股灾期间盈利 8.8%，2020 年疫情下跌期间盈利 6.6%。</li>
+          <li class="en"><b>Validation &amp; production.</b> Verified no look-ahead with truncation tests; froze the rules and forward-tested on unseen Aug. 2025 – Nov. 2026 exchange data; built an automated daily paper-trading pipeline with data QC, an integer-lot ledger and flagged-loss reports (see <a href="paper.html">Paper Trading</a>).</li>
+          <li class="zh"><b>验证与上线：</b>以截断测试验证无前视；冻结规则后在未使用过的 2025.08–2026.11 交易所数据上做前瞻检验；搭建每日自动运行的模拟盘流程，包括数据核对、整数手数记账与异常亏损报告（见<a href="paper.html">模拟盘策略</a>）。</li>
+        </ul>
+        <div class="tags"><span class="tag">Time-series momentum</span><span class="tag">Risk parity</span><span class="tag">Volatility targeting</span><span class="tag">Python</span></div>
+      </article>
+
+      <article class="card">
+        <div class="entry-head">
+          <h3><span class="en">Taiwan Index-Futures Dividend-Adjusted Basis</span><span class="zh">台指期股利调整基差研究</span></h3>
+          <span class="when"><span class="en">Sept. 2026 – Nov. 2026</span><span class="zh">2026.09 – 2026.11</span></span>
+        </div>
+        <p class="entry-sub"><span class="en">Researcher<span class="dot">·</span>New York</span><span class="zh">研究<span class="dot">·</span>纽约</span></p>
+        <div class="metrics">
+          <span class="metric"><span class="en">Seasonal R² 0.22 → 0.03</span><span class="zh">月份季节性 R² 0.22 → 0.03</span></span>
+          <span class="metric"><span class="en">Predicts trend returns: t = 2.86, Holm p = 0.013</span><span class="zh">预测趋势收益：t = 2.86，Holm p = 0.013</span></span>
+        </div>
+        <ul class="points">
+          <li class="en">Backed out daily dividend points from TAIEX total-return vs. price indices and adjusted the TX basis with point-in-time expected dividends. The adjusted basis predicted 20-day TX trend-strategy returns, mainly in downtrends, but not index returns.</li>
+          <li class="zh">由加权报酬指数与价格指数反推每日除息点数，用当时可得的预期股利调整台指期基差。调整后基差不能预测指数收益，但能预测台指期趋势策略未来 20 日收益，主要出现在下跌趋势中。</li>
+        </ul>
+        <div class="tags"><span class="tag">Futures basis</span><span class="tag">Dividends</span><span class="tag">Multiple testing</span><span class="tag">TAIFEX / TWSE</span></div>
+      </article>
+
+      <article class="card">
+        <div class="entry-head">
+          <h3><span class="en">Citi Cup — FX Risk Signal Model</span><span class="zh">花旗杯金融创新应用大赛：外汇风险信号模型</span></h3>
+          <span class="when"><span class="en">Dec. 2024 – Jul. 2025</span><span class="zh">2024.12 – 2025.07</span></span>
+        </div>
+        <p class="entry-sub"><span class="en">Second Prize; Citi China Financial Markets Challenge Award<span class="dot">·</span>Shenzhen</span><span class="zh">二等奖；花旗中国金融市场部挑战奖<span class="dot">·</span>深圳</span></p>
+        <ul class="points">
+          <li class="en"><b>Mixed-frequency volatility.</b> Implemented a CARR-MIDAS model on USD/CNH, with monthly economic policy uncertainty (EPU) driving long-run volatility and daily returns driving short-run dynamics, scored by MSE and QLIKE against GARCH. Volatility was forecastable while direction stayed near a random walk, so the output was framed as a hedge-timing risk signal rather than a directional trade.</li>
+          <li class="zh"><b>混频波动率模型：</b>在美元兑离岸人民币上实现 CARR-MIDAS 模型，以月度经济政策不确定性指数（EPU）驱动长期波动、日频收益驱动短期波动，用 MSE 与 QLIKE 评估并与 GARCH 对比；发现波动可预测而方向接近随机游走，因此把输出定位为提示对冲时点的风险信号，而非方向交易。</li>
+          <li class="en"><b>Multi-currency factor framework.</b> Built numeraire-free currency baskets from triangular no-arbitrage and clustered them into dollar, European safe-haven and commodity blocs; designed Fama–MacBeth tests of carry, value, momentum and volatility factors, and portfolio optimization with bloc limits to meet client drawdown and horizon targets.</li>
+          <li class="zh"><b>多货币因子框架：</b>利用无三角套利关系构建与基准货币无关的货币篮子，按篮子相关性聚类出美元、欧洲避险、商品货币三大阵营；结合套息、价值、动量与波动率因子设计 Fama–MacBeth 检验，以及带阵营约束的组合优化，满足客户对回撤与期限的定制要求。</li>
+        </ul>
+        <div class="tags"><span class="tag">MIDAS</span><span class="tag">Volatility forecasting</span><span class="tag">FX factors</span></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=20261201k"></script>
+</body>
+</html>

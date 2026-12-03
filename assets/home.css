@@ -1,0 +1,91 @@
+/* Homepage layout, kept separate from the strategy and internship pages. */
+.home-page .home-hero { padding: 56px 0 40px; }
+.home-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 176px;
+  align-items: start;
+  gap: 44px;
+}
+.home-hero .avatar {
+  grid-column: 2;
+  grid-row: 1;
+  width: 176px;
+  height: 208px;
+  margin-top: 4px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+.home-hero .hero-text { grid-column: 1; grid-row: 1; }
+.home-hero h1 { margin: 0 0 12px; font-size: 44px; line-height: 1.15; }
+.home-hero h1 .alt { font-size: 20px; margin-left: 14px; color: var(--muted); }
+.home-hero .role { margin: 0; font-size: 16px; font-weight: 500; color: var(--muted); }
+.home-bio { margin: 22px 0; max-width: 64ch; }
+.home-bio p { margin: 0; font-size: 16px; line-height: 1.8; }
+.home-bio p + p { margin-top: 10px; color: var(--muted); }
+.home-hero .contacts { gap: 8px; }
+.home-hero .chip { padding: 7px 12px; font-size: 13px; }
+
+.home-page .home-explore { border-top: 1px solid var(--line); padding: 40px 0; }
+.home-page .section-title { margin-bottom: 20px; }
+.home-explore .go-grid { gap: 12px; }
+.home-explore .go { padding: 18px 16px; box-shadow: none; }
+.home-explore .go .t { gap: 10px; font-size: 15px; align-items: baseline; }
+.home-explore .go .d { margin-top: 8px; font-size: 13px; line-height: 1.65; }
+
+.home-background { border-top: 1px solid var(--line); padding: 40px 0; }
+.home-background-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.home-background section { min-width: 0; border: 0; padding: 0; }
+.home-background #skills { padding: 32px 0 0; border-top: 1px solid var(--line); }
+.home-education-list .school { gap: 16px; }
+.home-education-list .school + .school { border-top: 1px solid var(--line); padding-top: 24px; margin-top: 24px; }
+.home-education-list .school-logo { width: 44px; height: 48px; }
+.home-education-list h3 { margin: 0; font-size: 17px; font-weight: 650; line-height: 1.5; }
+.home-education-list .entry-sub { margin: 6px 0 0; font-size: 14px; line-height: 1.65; }
+.home-education-list .school-period { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.home-education-list .school-awards { margin: 10px 0 0; font-size: 13px; line-height: 1.75; }
+.home-skill-group + .home-skill-group { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.home-skill-group .skill-h { margin: 0 0 10px; font-size: 12px; }
+.home-skill-group p { max-width: 72ch; margin: 0; font-size: 14px; line-height: 1.8; }
+.home-skill-tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.home-skill-tags li { padding: 3px 8px; font-size: 12.5px; line-height: 1.5; border-radius: 5px; background: var(--accent-soft); color: var(--accent); }
+.home-page footer { padding: 22px 0 30px; }
+
+@media (max-width: 860px) {
+  .home-hero-grid { grid-template-columns: minmax(0, 1fr) 144px; gap: 28px; }
+  .home-hero .avatar { width: 144px; height: 176px; }
+  .home-hero h1 { font-size: 38px; }
+  .home-hero h1 .alt { display: block; margin: 8px 0 0; font-size: 17px; }
+  .home-explore .go-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .home-page .home-hero { padding: 36px 0 30px; }
+  .home-hero-grid { grid-template-columns: minmax(0, 1fr) 88px; gap: 0 20px; }
+  .home-hero .hero-text { display: contents; }
+  .home-heading { grid-column: 1; grid-row: 1; min-width: 0; }
+  .home-hero .avatar { grid-column: 2; grid-row: 1; width: 88px; height: 104px; border-radius: 10px; margin-top: 0; }
+  .home-hero h1 { font-size: 30px; margin-bottom: 10px; }
+  .home-hero h1 .alt { font-size: 15px; margin-top: 5px; }
+  .home-hero .role { font-size: 13px; line-height: 1.75; }
+  .home-bio { grid-column: 1 / -1; margin: 22px 0 20px; }
+  .home-bio p { font-size: 15px; line-height: 1.85; }
+  .home-hero .contacts { grid-column: 1 / -1; gap: 8px; }
+  .home-hero .chip { padding: 7px 10px; font-size: 12px; }
+  .home-page .home-explore { padding: 30px 0; }
+  .home-page .section-title { margin-bottom: 18px; }
+  .home-explore .go { padding: 16px 14px; }
+  .home-background { padding: 30px 0; }
+  .home-background-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .home-background #skills { padding: 28px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .home-education-list .school + .school { padding-top: 20px; margin-top: 20px; }
+}
+@media (max-width: 359px) {
+  .home-hero-grid { grid-template-columns: minmax(0, 1fr) 72px; gap: 0 16px; }
+  .home-hero .avatar { width: 72px; height: 88px; }
+  .home-hero h1 { font-size: 27px; }
+  .home-hero .chip { padding-inline: 8px; }
+  .home-explore .go-grid { grid-template-columns: minmax(0, 1fr); }
+  .home-education-list .school { gap: 12px; }
+  .home-education-list .school-logo { width: 36px; height: 42px; }
+  .home-education-list .school-period { white-space: normal; }
+}

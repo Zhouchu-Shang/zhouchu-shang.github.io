@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaifeng · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — Quantitative Asset Allocation Intern at Shenzhen Kaifeng Investment Management: mind map and details.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261203-exp9">
+</head>
+<body data-title-en="Kaifeng" data-title-zh="凯丰投资">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html" class="active" aria-current="page"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <a class="back-link" href="experience.html"><span class="en">← All experience</span><span class="zh">← 返回实习经历</span></a>
+      <h1><span class="en">Shenzhen Kaifeng Investment Management</span><span class="zh">深圳市凯丰投资管理有限公司</span></h1>
+      <p><span class="en">Quantitative Asset Allocation Intern · Shenzhen · Dec. 2024 – Mar. 2025 · Macro &amp; quantitative hedge fund, US$1.4B+ AUM</span><span class="zh">资产配置量化实习生 · 深圳 · 2024.12 – 2025.03</span></p>
+      <p class="intro"><span class="en">Market-timing signals for China stock-index futures, built from market-wide sentiment and order flow. I constructed six sentiment factor families, tested them, turned the best signals into long/short timing rules on IF, IH, IC and IM, then rebuilt the data through mid-2025 to test the signals on a period the original backtest never used.</span><span class="zh">用全市场情绪和资金流构建股指期货择时信号。我构建了六个情绪因子家族并做检验，把最好的信号做成 IF、IH、IC、IM 的多空择时规则；之后把数据重建到 2025 年中，在原回测从未用过的时间段上检验这些信号。</span></p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap wrap-wide">
+      <p class="section-title"><span class="en">Mind map</span><span class="zh">思维导图</span></p>
+      <div class="card mm-card mm-deep">
+        <div class="mm" role="group" aria-label="Mind map">
+          <div class="mm-root">
+            <div class="co"><span class="en">Kaifeng</span><span class="zh">凯丰投资</span></div>
+            <div class="meta"><span class="en">Quantitative Asset Allocation Intern</span><span class="zh">资产配置量化实习生</span><br><span class="en">Dec. 2024 – Mar. 2025</span><span class="zh">2024.12 – 2025.03</span></div>
+          </div>
+          <ul class="mm-branches">
+        <li class="mm-branch" style="--c: var(--b1)">
+          <div class="mm-node"><span class="en">A-share sentiment timing</span><span class="zh">A 股情绪择时</span></div>
+          <ul class="mm-branches mm-sub">
+            <li class="mm-branch" style="--c: var(--l0)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Foundation</span><span class="zh">基础</span></span><span class="nm"><span class="en">Data and logic</span><span class="zh">数据与逻辑</span></span><span class="qq"><span class="en">Why should sentiment predict?</span><span class="zh">情绪为什么能预测？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Data</span><span class="zh">数据</span></span><span class="en">Turnover, breadth, limit-up/down, streaks, order flow; IF/IH/IC/IM contracts</span><span class="zh">成交额、市场宽度、涨跌停、连板、资金流；IF/IH/IC/IM 逐合约行情</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Logic</span><span class="zh">逻辑</span></span><span class="en">Continuation (wealth effect) vs. exhaustion (buying used up)</span><span class="zh">情绪延续（赚钱效应）与情绪透支（买盘用尽）</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Checks</span><span class="zh">核对</span></span><span class="en">Rebuilt turnover matches official data (correlation 1.000 / 0.9996)</span><span class="zh">重建成交额与官方数据一致（相关系数 1.000 / 0.9996）</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l1)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 1</span><span class="zh">第一层</span></span><span class="nm"><span class="en">Factor construction</span><span class="zh">因子构建</span></span><span class="qq"><span class="en">How does a mood become a signal?</span><span class="zh">情绪怎样变成信号？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Families</span><span class="zh">家族</span></span><span class="en">Trading heat, style, limit-up/down, breadth, streak height, order flow</span><span class="zh">交易热度、风格、涨跌停、市场宽度、连板高度、资金流</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Direction</span><span class="zh">方向</span></span><span class="en">Set by economic logic before looking at returns</span><span class="zh">看收益之前按经济逻辑确定</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Windows</span><span class="zh">窗口</span></span><span class="en">Averaged across look-backs, never picked from a heatmap</span><span class="zh">多个窗口取平均，不从热力图里挑</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l2)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 2</span><span class="zh">第二层</span></span><span class="nm"><span class="en">Timing rules</span><span class="zh">择时规则</span></span><span class="qq"><span class="en">Can it be traded?</span><span class="zh">能不能交易？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Markets</span><span class="zh">标的</span></span><span class="en">Long/short timing on IF, IH, IC and IM</span><span class="zh">IF、IH、IC、IM 多空择时</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Sizing</span><span class="zh">仓位</span></span><span class="en">Volatility-targeted; signal at the close, trade the next session</span><span class="zh">按目标波动缩放；收盘出信号，下一交易时段执行</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Costs</span><span class="zh">成本</span></span><span class="en">Fees and roll costs; returns inside each contract</span><span class="zh">计手续费和换月成本；收益在单个合约内计算</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l3)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 3</span><span class="zh">第三层</span></span><span class="nm"><span class="en">Out-of-sample test</span><span class="zh">样本外检验</span></span><span class="qq"><span class="en">Does it hold on unseen data?</span><span class="zh">在没见过的数据上还成立吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Split</span><span class="zh">划分</span></span><span class="en">Design 2013–2021; 2022–2025H1 left untouched</span><span class="zh">设计期 2013–2021；2022–2025H1 不参与设计</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Rules</span><span class="zh">规则</span></span><span class="en">Combination method and product criteria written down in advance</span><span class="zh">组合方法和产品标准事先写好</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Regimes</span><span class="zh">行情</span></span><span class="en">2024 small-cap sell-off and policy rally examined separately</span><span class="zh">单独检查 2024 年小盘暴跌和政策急涨</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l6)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Conclusion</span><span class="zh">结论</span></span><span class="nm"><span class="en">What holds up</span><span class="zh">最终结论</span></span><span class="qq"><span class="en">What is left?</span><span class="zh">最后留下了什么？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Robust</span><span class="zh">稳健</span></span><span class="en">Limit-up activity: positive in both the design and the test period</span><span class="zh">涨跌停家族：设计期和检验期都为正</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Use</span><span class="zh">用途</span></span><span class="en">A small input to a diversified, volatility-targeted futures portfolio</span><span class="zh">作为多元化、按目标波动管理的期货组合中的小权重输入</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Lesson</span><span class="zh">经验</span></span><span class="en">Fix direction and criteria first; heatmaps check robustness, not pick settings</span><span class="zh">先定方向和标准；热力图用来查稳健性，不用来挑参数</span></span></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li class="mm-branch" style="--c: var(--b2)">
+          <div class="mm-node"><span class="en">Order flow</span><span class="zh">大小单资金流</span></div>
+          <ul class="mm-branches mm-sub">
+            <li class="mm-branch" style="--c: var(--l0)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Foundation</span><span class="zh">基础</span></span><span class="nm"><span class="en">Data and hypotheses</span><span class="zh">数据与假设</span></span><span class="qq"><span class="en">Who is better informed?</span><span class="zh">谁更懂行？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Data</span><span class="zh">数据</span></span><span class="en">5,367 stocks; size buckets × aggressive/passive × buy/sell</span><span class="zh">5,367 只股票；分档 × 主动/被动 × 买/卖</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Checks</span><span class="zh">核对</span></span><span class="en">Passive selling equals aggressive buying after aggregation</span><span class="zh">汇总后被动卖出等于主动买入</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Hypotheses</span><span class="zh">假设</span></span><span class="en">Large aggressive buying informed; small chasing; passive earns reversal</span><span class="zh">大单主动买入有信息；小单追涨；被动挂单赚反转</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l1)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 1</span><span class="zh">第一层</span></span><span class="nm"><span class="en">Signal construction</span><span class="zh">信号构建</span></span><span class="qq"><span class="en">How to isolate the information?</span><span class="zh">怎样分离出信息？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Aggregation</span><span class="zh">汇总</span></span><span class="en">Stock flows summed to CSI 300, 500 and 1000 constituents</span><span class="zh">个股资金流按沪深 300、中证 500、中证 1000 成分股汇总</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Cleaning</span><span class="zh">清洗</span></span><span class="en">Same-day and recent price moves regressed out, past data only</span><span class="zh">剔除当天和近期涨跌的影响，只用历史数据</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Scale</span><span class="zh">口径</span></span><span class="en">Flows measured relative to turnover, then standardised</span><span class="zh">资金流按成交额归一化后标准化</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l2)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 2</span><span class="zh">第二层</span></span><span class="nm"><span class="en">Predictive tests</span><span class="zh">预测检验</span></span><span class="qq"><span class="en">Do flows predict index futures?</span><span class="zh">资金流能预测股指期货吗？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Panel</span><span class="zh">面板</span></span><span class="en">Pooled IF, IC, IM; Driscoll–Kraay standard errors</span><span class="zh">合并 IF、IC、IM；Driscoll–Kraay 标准误</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Correction</span><span class="zh">校正</span></span><span class="en">Holm across the four pre-registered hypotheses</span><span class="zh">对事先写好的四个假设做 Holm 校正</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Trading</span><span class="zh">交易</span></span><span class="en">Flow, trend and carry sleeves combined with costs</span><span class="zh">资金流、趋势、carry 三个子策略合并，扣成本</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l3)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Layer 3</span><span class="zh">第三层</span></span><span class="nm"><span class="en">Structural diagnosis</span><span class="zh">结构诊断</span></span><span class="qq"><span class="en">Why does order size say less?</span><span class="zh">订单大小为什么说明不了问题？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Pattern</span><span class="zh">规律</span></span><span class="en">Aggressive positive, passive negative — in every size bucket</span><span class="zh">主动为正、被动为负，各档都一样</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Shift</span><span class="zh">变化</span></span><span class="en">Large-order share of aggressive buying ~55% → ~43%</span><span class="zh">大单在主动买入中的占比约 55% → 约 43%</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Cause</span><span class="zh">原因</span></span><span class="en">Algorithmic order splitting makes institutions look small</span><span class="zh">算法拆单让机构看起来像小单</span></span></li>
+              </ul>
+            </li>
+            <li class="mm-branch" style="--c: var(--l6)">
+              <div class="mm-node flow-node"><span class="lyr"><span class="en">Conclusion</span><span class="zh">结论</span></span><span class="nm"><span class="en">What holds up</span><span class="zh">最终结论</span></span><span class="qq"><span class="en">What is left?</span><span class="zh">最后留下了什么？</span></span></div>
+              <ul class="mm-leaves">
+                <li><span class="leaf"><span class="k"><span class="en">Signal</span><span class="zh">信号</span></span><span class="en">Urgency to trade matters, not who trades</span><span class="zh">重要的是急着成交的一方，而不是谁在交易</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Direction</span><span class="zh">方向</span></span><span class="en">Aggressive buying continues rather than reverses</span><span class="zh">主动买入之后是延续，而不是回吐</span></span></li>
+                <li><span class="leaf"><span class="k"><span class="en">Next</span><span class="zh">下一步</span></span><span class="en">Account-level or intraday data to recover investor type</span><span class="zh">用账户层面或日内数据还原投资者类型</span></span></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">A-share sentiment timing: the storyline</span><span class="zh">A 股情绪择时：研究主线</span></p>
+      <p class="flow-lead"><span class="en">Each layer of the mind map answers the question the previous one left open — from a market mood to a futures position that has to survive data it has never seen. Exact parameters are left out on purpose.</span><span class="zh">思维导图里的每一层，都在回答上一层留下的问题：从市场情绪，走到一个必须经得起未见数据检验的期货仓位。具体参数有意不公开。</span></p>
+      <div class="card flow-card">
+        <ol class="flow-chain">
+          <li><span class="n">1</span><span><span class="en">Retail-heavy A-share trading pushes prices away and back. But one indicator can mean continuation or exhaustion — so which direction is right?</span><span class="zh">A 股散户成交占比高，情绪会推动价格偏离再修正。但同一个指标既可以解释成延续，也可以解释成透支——方向该怎么定？</span></span></li>
+          <li><span class="n">2</span><span><span class="en">Six sentiment families built from market-wide data, rebuilt from stock-level records and checked against official series.</span><span class="zh">用全市场数据构建六个情绪因子家族，并用个股数据重建、和官方序列逐项核对。</span></span></li>
+          <li><span class="n">3</span><span><span class="en">Directions fixed by economic logic before any test; every family averaged across look-back windows instead of picking the best one.</span><span class="zh">在任何检验之前按经济逻辑定方向；每个家族在多个窗口上取平均，不挑最好的窗口。</span></span></li>
+          <li><span class="n">4</span><span><span class="en">Turned into volatility-targeted timing positions on IF, IH, IC and IM, with costs and same-contract futures returns.</span><span class="zh">做成 IF、IH、IC、IM 上按目标波动缩放的择时仓位，扣成本，并只用同一合约计算期货收益。</span></span></li>
+          <li><span class="n">5</span><span><span class="en">Judged on an untouched 2022–2025 test period: limit-up activity was the family that held up in both periods.</span><span class="zh">在从未使用过的 2022–2025 年检验期上评判：涨跌停家族是两个时期都站得住的信号。</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">Order flow: the storyline</span><span class="zh">大小单资金流：研究主线</span></p>
+      <p class="flow-lead"><span class="en">Each layer of the mind map answers the question the previous one left open — from who is trading to why order size says less than it used to. Exact parameters are left out on purpose.</span><span class="zh">思维导图里的每一层，都在回答上一层留下的问题：从“谁在交易”，走到“为什么订单大小越来越说明不了问题”。具体参数有意不公开。</span></p>
+      <div class="card flow-card">
+        <ol class="flow-chain">
+          <li><span class="n">1</span><span><span class="en">Order flow is zero-sum: every aggressive buy meets a passive sell. So the real question is who is better informed — large orders as institutions, small orders as retail?</span><span class="zh">资金流是零和的：每一笔主动买入都对应一笔被动卖出。所以真正的问题是谁更懂行——大单代表机构、小单代表散户吗？</span></span></li>
+          <li><span class="n">2</span><span><span class="en">Order-size flows of 5,367 stocks aggregated to index constituents, with checks that buying and selling balance.</span><span class="zh">把 5,367 只股票的大小单资金流汇总到指数成分股，并核对买卖两边是否平衡。</span></span></li>
+          <li><span class="n">3</span><span><span class="en">Four hypotheses written from the literature before testing; the mechanical same-day price effect removed using past data only.</span><span class="zh">检验前根据文献写好四个假设；只用历史数据剔除当天涨跌带来的机械影响。</span></span></li>
+          <li><span class="n">4</span><span><span class="en">Tested pooled across IF, IC and IM with dependence-robust standard errors and multiple-testing correction, on a design and an untouched test period.</span><span class="zh">在 IF、IC、IM 上合并检验，用考虑相关性的标准误和多重检验校正，分设计期和未使用过的检验期。</span></span></li>
+          <li><span class="n">5</span><span><span class="en">What carries information is urgency — aggressive versus passive — not order size, as algorithmic splitting makes institutions look small.</span><span class="zh">有信息量的是“急不急”——主动还是被动——而不是订单大小：算法拆单让机构看起来像小单。</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrap stack">
+      <p class="section-title"><span class="en">Details</span><span class="zh">详细说明</span></p>
+      <article class="card proj-detail" style="--c: var(--b1)">
+        <h3><span class="en">A-share sentiment factors</span><span class="zh">A 股情绪因子</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Data</span><span class="zh">数据</span></div><div class="fv"><span class="en">Market-wide daily statistics (two-market turnover, limit-up and limit-down counts, advancing stocks, consecutive limit-ups) and stock-level order flow</span><span class="zh">全市场日度统计（两市成交额、涨跌停家数、上涨家数、连续涨停）以及个股资金流</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily; signal at the close, traded the next day</span><span class="zh">日频；收盘出信号，次日交易</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">SSE 50, CSI 300, CSI 500, CSI 1000; IF, IH, IC, IM futures</span><span class="zh">上证50、沪深300、中证500、中证1000；IF、IH、IC、IM 期货</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">6 factor families × 5 smoothing windows (20–252 days)</span><span class="zh">6 个因子家族 × 5 个平滑窗口（20–252 日）</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Period</span><span class="zh">区间</span></div><div class="fv"><span class="en">2012-01 – 2025-06</span><span class="zh">2012-01 至 2025-06</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Question</span><span class="zh">研究问题</span></dt>
+          <dd><span class="en">Can market-wide sentiment — trading heat, breadth, limit-up activity and order flow — predict the next moves of China stock-index futures?</span><span class="zh">全市场情绪（交易热度、市场宽度、涨停活跃度、资金流）能否预测股指期货接下来的涨跌？</span></dd>
+          <dt><span class="en">Factors</span><span class="zh">因子</span></dt>
+          <dd><span class="en">Six families: trading heat (two-market turnover), style (Shanghai minus Shenzhen turnover), limit-up minus limit-down counts, breadth (share of advancing stocks), streak height (total consecutive limit-up days) and order flow (active buying minus active selling by order size). Each is smoothed over windows from 20 to 252 days.</span><span class="zh">六个因子家族：交易热度（两市成交额）、风格（沪市减深市成交额）、涨跌停（主板涨停家数减跌停家数）、市场宽度（上涨家数占比）、连板高度（连续涨停天数之和）和资金流（各档主动买入减主动卖出）。每个家族在 20 到 252 日的多个窗口上平滑。</span></dd>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Signal directions were set by economic logic before testing; signals were evaluated with IC and ICIR and multivariate regressions on index and futures returns, across indices and windows.</span><span class="zh">先按经济逻辑确定信号方向，再用 IC、ICIR 和多元回归，在不同指数、不同窗口上检验它们对指数和期货收益的预测力。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">Effects depended on index size: order flow showed continuation for CSI 500 and CSI 1000 but reversal for CSI 300 and SSE 50. The limit-up family was the most consistent: its net Sharpe was 0.52 in 2013–2021 and stayed positive (0.18) in 2022–2025.</span><span class="zh">效应和指数规模有关：资金流对中证500、中证1000 呈延续，对沪深300、上证50 呈反转。涨跌停家族最稳定：2013–2021 年扣成本夏普 0.52，2022–2025 年仍为正（0.18）。</span></dd>
+        </dl>
+      </article>
+      <article class="card proj-detail" style="--c: var(--b2)">
+        <h3><span class="en">Index-futures timing and out-of-sample validation</span><span class="zh">股指期货择时与样本外检验</span></h3>
+        <p class="facts-title"><span class="en">Data at a glance</span><span class="zh">数据概览</span></p>
+        <div class="facts">
+          <div class="fact"><div class="fk"><span class="en">Data</span><span class="zh">数据</span></div><div class="fv"><span class="en">Contract-level IF, IH, IC, IM daily prices with same-contract returns; stock-level order flow by order size</span><span class="zh">IF、IH、IC、IM 逐合约日行情（同一合约计算收益）；按订单大小划分的个股资金流</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Frequency</span><span class="zh">频率</span></div><div class="fv"><span class="en">Daily; costs of 1.5 bp per side</span><span class="zh">日频；单边成本 1.5 bp</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Instruments</span><span class="zh">品种</span></div><div class="fv"><span class="en">4 index futures (IM from 2022-07)</span><span class="zh">4 个股指期货（IM 自 2022-07 起）</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Breadth</span><span class="zh">宽度</span></div><div class="fv"><span class="en">Order flow on 5,367 A-shares: 4 order sizes × active/passive × buy/sell</span><span class="zh">资金流覆盖 5,367 只 A 股：4 个档位 × 主动/被动 × 买/卖</span></div></div>
+          <div class="fact"><div class="fk"><span class="en">Period</span><span class="zh">区间</span></div><div class="fv"><span class="en">Design 2013–2021; test 2022-01 – 2025-06</span><span class="zh">设计期 2013–2021；检验期 2022-01 至 2025-06</span></div></div>
+        </div>
+        <dl>
+          <dt><span class="en">Method</span><span class="zh">方法</span></dt>
+          <dd><span class="en">Threshold-triggered long/short rules on IF, IH, IC and IM. The best CSI 500 signal, the ChiNext limit-up count, returned 19.5% a year with a Sharpe of 0.96 and a 24.1% max drawdown over 2012–2021 before costs.</span><span class="zh">在 IF、IH、IC、IM 上设计阈值触发的多空规则。中证500 上最优信号为创业板涨停家数：2012–2021 年回测（未扣成本）年化 19.5%，夏普 0.96，最大回撤 24.1%。</span></dd>
+          <dt><span class="en">Rebuild</span><span class="zh">数据重建</span></dt>
+          <dd><span class="en">The original backtest ended in 2021, so 2022-01 to 2025-06 is a genuine test period. I rebuilt the inputs through 2025 from stock-level data and checked them against official series (turnover correlation 1.000 for Shanghai and 0.9996 for Shenzhen; breadth 0.996), added transaction costs, used same-contract futures returns, and averaged every family across all windows instead of picking the best one.</span><span class="zh">原回测只到 2021 年，所以 2022-01 至 2025-06 是真正的检验期。我用个股数据把输入重建到 2025 年，并与官方数据核对（成交额相关系数沪市 1.000、深市 0.9996，市场宽度 0.996）；加入交易成本，用同一合约计算期货收益，并把每个家族在所有窗口上取平均，不再挑最好的窗口。</span></dd>
+          <dt><span class="en">Results</span><span class="zh">结果</span></dt>
+          <dd><span class="en">Out of sample, the limit-up family was the most robust signal: positive in both the 2013–2021 design period and the 2022–2025 test period.</span><span class="zh">样本外检验中，涨跌停家族是最稳健的信号：在 2013–2021 年设计期和 2022–2025 年检验期都为正。</span></dd>
+          <dt><span class="en">Order flow</span><span class="zh">资金流</span></dt>
+          <dd><span class="en">Aggregated the order-size flows of 5,367 stocks to index constituents and removed the same-day mechanical price effect. The informative part was aggressive versus passive trading rather than order size: the share of large and extra-large orders in CSI 300 active buying fell from about 55% to 43% over 2017–2025, consistent with algorithmic order splitting making order size a weaker proxy for investor type.</span><span class="zh">把 5,367 只股票的大小单资金流汇总到指数成分股，并剔除当天涨跌的机械影响。有信息量的是主动与被动之分，而不是订单大小：2017–2025 年沪深 300 成分股的大单和超大单在主动买入中的占比由约 55% 降至 43%，说明算法拆单让订单大小越来越难代表投资者类型。</span></dd>
+          <dt><span class="en">Takeaway</span><span class="zh">结论</span></dt>
+          <dd><span class="en">Sentiment signals are most useful as one input to a diversified, volatility-targeted futures portfolio, with limit-up activity the most reliable component.</span><span class="zh">情绪信号最适合作为多元化、波动率目标化的期货组合中的一个输入，其中涨停活跃度最可靠。</span></dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
+  </div>
+</footer>
+
+<script src="assets/main.js?v=20261203-exp9"></script>
+</body>
+</html>

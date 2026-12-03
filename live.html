@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Strategies · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — China ETF cross-sectional rotation for a small personal account: rules, my live trading record since 16 January 2025, largest rebalances and the subjective overlay.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261203c">
+</head>
+<body data-title-en="Live Strategies" data-title-zh="实盘策略" data-live-start="2025-01-16">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html" class="active" aria-current="page"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <h1><span class="en">China ETF rotation</span><span class="zh">中国 ETF 截面轮动</span></h1>
+      <p>
+        <span class="en">This is my independently managed A-share account, primarily investing in China-listed ETFs covering broad-market and sector A-shares, overseas equities, commodities such as gold, and bonds. I adjust the holdings through monthly rotation.</span>
+        <span class="zh">这是我独立管理的 A 股账户，主要投资国内上市的 ETF，覆盖 A 股宽基与行业、海外股票市场、黄金等商品及债券，并通过月度轮动调整持仓。</span>
+      </p>
+      <div class="status-strip">
+        <div><span class="k"><span class="en">Live since</span><span class="zh">实盘开始</span></span><span class="v">2025-01-16</span></div>
+        <div><span class="k"><span class="en">Account</span><span class="zh">账户</span></span><span class="v"><span class="en">personal A-share account, ~RMB 50,000</span><span class="zh">个人 A 股账户，约 5 万元</span></span></div>
+        <div><span class="k"><span class="en">Rebalancing</span><span class="zh">调仓</span></span><span class="v"><span class="en">monthly, 5 ETFs</span><span class="zh">每月，持有 5 只</span></span></div>
+        <div><span class="k"><span data-kind="actual"><span class="en">Trading records through</span><span class="zh">实盘记录截至</span></span><span data-kind="backtest"><span class="en">Data through</span><span class="zh">数据截至</span></span></span><span class="v"><span data-ls="asof"></span></span></div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title">
+        <span data-kind="actual"><span class="en">My live return vs benchmark since <span data-ls="start"></span></span><span class="zh"><span data-ls="start"></span> 以来：实盘收益与基准</span></span><span data-kind="backtest"><span class="en">Strategy backtest vs benchmark since <span data-ls="start"></span></span><span class="zh"><span data-ls="start"></span> 以来：策略回测与基准</span></span>
+      </p>
+      <div class="stat-grid ls-grid">
+        <div class="stat"><div class="k"><span data-kind="actual"><span class="en">My live return</span><span class="zh">实盘收益</span></span><span data-kind="backtest"><span class="en">Strategy (backtest)</span><span class="zh">策略（回测）</span></span></div><div class="v" id="cmp-main-total">–</div></div>
+        <div class="stat"><div class="k"><span class="en">CSI 300 ETF</span><span class="zh">沪深300 ETF</span></div><div class="v" id="cmp-bench-total">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Excess return (pp)</span><span class="zh">超额收益（百分点）</span></div><div class="v" id="cmp-excess">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Excess per year (pp)</span><span class="zh">年化超额（百分点）</span></div><div class="v" id="cmp-excess-ann">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Max drawdown</span><span class="zh">最大回撤</span></div><div class="v" id="cmp-main-mdd">–</div></div>
+        <div class="stat"><div class="k"><span class="en">CSI 300 max drawdown</span><span class="zh">沪深300 最大回撤</span></div><div class="v" id="cmp-bench-mdd">–</div></div>
+      </div>
+      <div class="card chart-card">
+        <div class="chart-legend">
+          <span><i style="background: var(--chart-live)"></i><span data-kind="actual"><span class="en">My live return</span><span class="zh">实盘收益</span></span><span data-kind="backtest"><span class="en">Strategy (backtest)</span><span class="zh">策略（回测）</span></span></span>
+          <span><i style="background: var(--chart-replay)"></i><span class="en">CSI 300 ETF (benchmark)</span><span class="zh">沪深300 ETF（基准）</span></span>
+          <span><i style="background: var(--chart-live); opacity: 0.25; height: 8px"></i><span class="en">Excess</span><span class="zh">超额部分</span></span>
+        </div>
+        <div id="ls-chart" class="ls-chart"></div>
+      </div>
+      <p class="note" data-kind="backtest">
+        <span class="en">I began buying ETFs with real money on 16 January 2025. Until my trade records are compiled, the main line is a backtest of the strategy's rules on a RMB 50,000 account (net of commissions of 0.025% with a RMB 5 minimum, slippage, whole lots of 100), not my account's actual return; it will be replaced by my actual return once the records are added.</span>
+        <span class="zh">我从 2025 年 1 月 16 日开始用真实资金买入 ETF。成交记录整理完成前，主线是按策略规则对 5 万元账户做的回测（已扣佣金万 2.5、单笔最低 5 元和滑点，按 100 份整手交易），不是我账户的实际收益；记录补充后会替换为实际收益。</span>
+      </p>
+      <p class="note" data-kind="actual">
+        <span class="en">I opened my live ETF positions on 16 January 2025. The main line shows the actual cumulative return of my personal account, based on my real holdings and trading records, compared with the CSI 300 ETF over the same period. Excess return = my live cumulative return minus the benchmark's.</span>
+        <span class="zh">我于 2025 年 1 月 16 日开始实盘建仓。主线展示我个人账户基于真实持仓与成交记录的实际累计收益，并与同期沪深300 ETF 对比。超额收益 = 我的实盘累计收益 − 基准累计收益。</span>
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">How it works</span><span class="zh">策略规则</span></p>
+      <div class="skill-grid strategy-grid">
+        <div class="card"><h3 class="skill-h"><span class="en">Universe</span><span class="zh">品种池</span></h3>
+          <p><span class="en">28 China-listed ETFs: A-share broad and sector, overseas (Nasdaq, S&amp;P 500, Hang Seng, Nikkei, DAX), gold, soybean meal and government bonds; a money-market ETF stands in for cash.</span><span class="zh">28 只国内上市 ETF：A 股宽基与行业、海外（纳指、标普500、恒生、日经、德国）、黄金、豆粕和国债；货币 ETF 代表现金。</span></p></div>
+        <div class="card"><h3 class="skill-h"><span class="en">Signal</span><span class="zh">信号</span></h3>
+          <p><span class="en">Each month-end, rank every eligible ETF on its 3-, 6- and 12-month total return and average the ranks. An ETF whose 6-month return is below the money-market fund's is replaced by cash.</span><span class="zh">每个月末，按过去 3、6、12 个月的总收益给每只合格 ETF 排名并取平均；6 个月收益不如货币基金的，换成现金。</span></p></div>
+        <div class="card"><h3 class="skill-h"><span class="en">Diversification</span><span class="zh">分散</span></h3>
+          <p><span class="en">Hold 5; at most 2 A-share equity ETFs; skip a candidate whose 63-day correlation with an existing pick exceeds 0.8; weights by inverse volatility, at most 40% each.</span><span class="zh">持有 5 只；A 股股票类最多 2 只；与已选 ETF 的 63 日相关系数超过 0.8 就跳过；按波动率倒数分配权重，单只不超过 40%。</span></p></div>
+        <div class="card"><h3 class="skill-h"><span class="en">Fees</span><span class="zh">控制费用</span></h3>
+          <p><span class="en">Monthly rebalancing, and a held ETF is kept while it stays in the top 7, which avoids trading on small rank changes. Live trading fees since 2025: about RMB <span data-ls="fees"></span> in total.</span><span class="zh">每月只调仓一次；已持有的 ETF 只要排名仍在前 7 就不卖，避免因为名次小幅变化而交易。2025 年以来实盘手续费合计约 <span data-ls="fees"></span> 元。</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span class="en">Discretionary layer</span><span class="zh">主观层</span></p>
+      <div class="two-col">
+        <div class="card">
+          <h3 class="skill-h"><span class="en">My views, with a cap</span><span class="zh">我的观点，但有上限</span></h3>
+          <p><span class="en">I can tilt any ETF's score by at most ±0.15 (scores are ranks between 0 and 1), and every tilt has to come with a written reason. The cap means a view can move an ETF up or down a few places, but cannot override a strong trend; the momentum signal still decides most of the portfolio.</span><span class="zh">我可以给任意 ETF 的分数加减最多 0.15（分数是 0 到 1 之间的排名），而且每个观点都要写下理由。有了上限，观点只能让一只 ETF 前后移动几个名次，不能推翻一个强趋势；组合的大部分仍由动量信号决定。</span></p>
+        </div>
+        <div class="card">
+          <h3 class="skill-h"><span class="en">News as alternative data</span><span class="zh">新闻作为另类数据</span></h3>
+          <p><span class="en">I built a policy-attention signal from 3,252 days of CCTV Xinwen Lianbo headlines (2016–2024): how often each sector's keywords appear compared with the past year. With a rule fixed in advance, it would be added only if it improved results in both 2017–2020 and 2021–2024. It helped in the first period but not the second, partly because some sectors almost never appear in headlines, so it stays out of the model and serves as background reading for my views.</span><span class="zh">我用 3,252 天的新闻联播标题（2016–2024）构建了“政策关注度”信号：各行业关键词近期出现的频率相对过去一年的变化。事先定好规则：只有在 2017–2020 和 2021–2024 两段都改善结果才采用。它在第一段有改善、第二段没有，部分原因是有些行业几乎不出现在标题里，所以没有进入模型，只作为我形成观点时的参考。</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title"><span data-kind="actual"><span class="en">Largest rebalances in my live account</span><span class="zh">实盘中较大的几次换手</span></span><span data-kind="backtest"><span class="en">Largest rebalances in the backtest</span><span class="zh">回测中较大的几次换手</span></span></p>
+      <div class="card table-card rebalance-card" role="region" aria-label="调仓记录 / Rebalance history" tabindex="0">
+        <table class="data-table">
+          <thead><tr>
+            <th><span class="en">Trade date</span><span class="zh">交易日</span></th>
+            <th><span class="en">Turnover</span><span class="zh">换手</span></th>
+            <th><span class="en">Sold</span><span class="zh">卖出</span></th>
+            <th><span class="en">Bought</span><span class="zh">买入</span></th>
+            <th><span class="en">Fees (RMB)</span><span class="zh">费用（元）</span></th>
+          </tr></thead>
+          <tbody id="rebal-body"></tbody>
+        </table>
+      </div>
+      <p class="table-scroll-hint"><span class="en">Swipe horizontally to view all columns.</span><span class="zh">左右滑动可查看完整调仓记录。</span></p>
+      <p class="note">
+        <span class="en">Turnover = value traded as a share of the account (selling 50% and buying 50% counts as 100%). Rotations between US and other markets, and between equities and bonds, drive the largest switches.</span>
+        <span class="zh">换手 = 当日成交金额占账户的比例（卖出 50%、买入 50% 记为 100%）。最大的几次换手主要发生在美股与其他市场之间、股票与债券之间的切换。</span>
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title">
+        <span data-hkind="actual"><span class="en">My live holdings</span><span class="zh">我的实盘持仓</span></span>
+        <span data-hkind="model"><span class="en">Model account holdings (backtest, started with RMB 50,000)</span><span class="zh">模型账户持仓（回测，初始 5 万元）</span></span>
+      </p>
+      <div class="card table-card holdings-card" role="region" aria-label="持仓 / Holdings" tabindex="0">
+        <table class="data-table">
+          <thead><tr>
+            <th>ETF</th>
+            <th><span class="en">Lots (shares)</span><span class="zh">手数（股数）</span></th>
+            <th><span class="en">Cost (RMB)</span><span class="zh">买入金额（元）</span></th>
+            <th><span class="en">Market value (RMB)</span><span class="zh">最新市值（元）</span></th>
+            <th><span class="en">Weight</span><span class="zh">权重</span></th>
+            <th><span class="en">PnL this month (RMB)</span><span class="zh">本月盈亏（元）</span></th>
+          </tr></thead>
+          <tbody id="holdings-body"></tbody>
+        </table>
+      </div>
+      <p class="table-scroll-hint"><span class="en">Swipe horizontally to view all columns.</span><span class="zh">左右滑动可查看完整持仓。</span></p>
+      <p class="note">
+        <span class="en">Prices as of <span data-h="asof"></span>; "this month" is <span data-h="month"></span> to date. Lot = 100 shares. Cost is the average purchase cost of the shares still held; ETFs sold this month show their PnL up to the sale. Monthly PnL = market value now − value at last month-end − net purchases this month; the total also deducts this month's fees. Benchmark = the same starting value held entirely in the CSI 300 ETF (dividends included) since last month-end; versus benchmark = my PnL minus the benchmark's. Positions follow the signal of <span data-ls="signal"></span>. This page records my own research and trading and is not investment advice.</span>
+        <span class="zh">价格截至 <span data-h="asof"></span>；“本月”指 <span data-h="month"></span> 月初至今。1 手 = 100 份。买入金额为仍持有部分的平均成本；本月已卖出的 ETF 显示卖出前的盈亏。本月盈亏 = 最新市值 − 上月末市值 − 本月净买入金额；合计一行还扣除了本月手续费。基准 = 同样的月初资金从上月末起全仓持有沪深300 ETF（含分红）；相对基准 = 账户盈亏 − 基准盈亏。持仓对应 <span data-ls="signal"></span> 的信号。本页记录我自己的研究和交易，不构成投资建议。</span>
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="section-title">
+        <span data-hkind="actual"><span class="en">Last month's holdings (<span data-hp="month"></span>)</span><span class="zh">上月持仓（<span data-hp="month"></span>）</span></span>
+        <span data-hkind="model"><span class="en">Model account, last month (<span data-hp="month"></span>, backtest)</span><span class="zh">模型账户上月持仓（<span data-hp="month"></span>，回测）</span></span>
+      </p>
+      <div class="card table-card holdings-card" role="region" aria-label="上月持仓 / Last month's holdings" tabindex="0">
+        <table class="data-table">
+          <thead><tr>
+            <th>ETF</th>
+            <th><span class="en">Lots (shares)</span><span class="zh">手数（股数）</span></th>
+            <th><span class="en">Cost (RMB)</span><span class="zh">买入金额（元）</span></th>
+            <th><span class="en">Month-end value (RMB)</span><span class="zh">月末市值（元）</span></th>
+            <th><span class="en">Weight</span><span class="zh">权重</span></th>
+            <th><span class="en">PnL for the month (RMB)</span><span class="zh">当月盈亏（元）</span></th>
+          </tr></thead>
+          <tbody id="holdings-prev-body"></tbody>
+        </table>
+      </div>
+      <p class="table-scroll-hint"><span class="en">Swipe horizontally to view all columns.</span><span class="zh">左右滑动可查看完整持仓。</span></p>
+      <p class="note">
+        <span class="en">Positions and values at the close of <span data-hp="asof"></span>. ETFs sold during the month show their PnL up to the sale. Monthly PnL = month-end value − value at the previous month-end − net purchases during the month; the total also deducts the month's fees. Benchmark = the same starting value held entirely in the CSI 300 ETF for the month; versus benchmark = my PnL minus the benchmark's.</span>
+        <span class="zh">持仓和市值按 <span data-hp="asof"></span> 收盘计算。当月卖出的 ETF 显示其卖出前的盈亏。当月盈亏 = 月末市值 − 上月末市值 − 当月净买入金额；合计一行还扣除了当月手续费。基准 = 同样的月初资金当月全仓持有沪深300 ETF；相对基准 = 账户盈亏 − 基准盈亏。</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <span><span class="en">Data as of</span><span class="zh">数据截至</span> <span data-ls="asof"></span></span>
+  </div>
+</footer>
+
+<script src="data/live_strategy.js?v=20261203c"></script>
+<script src="assets/main.js?v=20261203c"></script>
+<script src="assets/live.js?v=20261203c"></script>
+</body>
+</html>

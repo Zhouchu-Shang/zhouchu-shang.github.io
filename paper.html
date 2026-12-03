@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper Trading · Zhouchu Shang</title>
+  <meta name="description" content="Zhouchu Shang — paper-trading track record of a multi-asset futures trend strategy with frozen rules, updated daily.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e6b68'/%3E%3Cpath d='M6 22 L12 15 L17 19 L26 9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>(function(){var l=null;try{l=localStorage.getItem("site-lang")}catch(e){}if(!l)l=(navigator.language||"").toLowerCase().indexOf("zh")===0?"zh":"en";document.documentElement.setAttribute("data-lang",l)})();</script>
+  <link rel="stylesheet" href="assets/style.css?v=20261201-layout">
+</head>
+<body data-title-en="Paper Trading" data-title-zh="模拟盘策略">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="en">Zhouchu Shang</span><span class="zh">商周初</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="nav-links">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="experience.html"><span class="en">Experience</span><span class="zh">实习经历</span></a>
+      <a href="projects.html"><span class="en">Projects</span><span class="zh">项目经历</span></a>
+      <a href="live.html"><span class="en">Live Strategies</span><span class="zh">实盘策略</span></a>
+      <a href="paper.html" class="active" aria-current="page"><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></a>
+    </nav>
+    <button class="lang-btn" id="lang-btn" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+  <header class="page-head">
+    <div class="wrap">
+      <h1><span class="en">Paper Trading</span><span class="zh">模拟盘策略</span></h1>
+      <p>
+        <span class="en">Strategies with frozen rules, run every trading day in a simulated account. No real money is involved.</span>
+        <span class="zh">规则冻结后，在模拟账户中每个交易日运行的策略，不涉及真实资金。</span>
+      </p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="entry-head" style="margin-bottom:6px">
+        <h2 class="section-lead" style="margin:0"><span class="en">Multi-asset futures trend</span><span class="zh">多资产期货趋势</span></h2>
+        <span class="when"><span class="en">Data through</span><span class="zh">数据截至</span> <span data-fill="end"></span></span>
+      </div>
+      <p class="entry-sub" style="margin-bottom:20px">
+        <span class="en">85 China futures + Taiwan index futures<span class="dot">·</span>weekly rebalancing<span class="dot">·</span>10% target volatility<span class="dot">·</span><a href="projects.html">research details</a></span>
+        <span class="zh">85 个中国期货品种 + 台指期<span class="dot">·</span>每周调仓<span class="dot">·</span>10% 目标波动<span class="dot">·</span><a href="projects.html">研究详情</a></span>
+      </p>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="k"><span class="en">Cumulative</span><span class="zh">累计收益</span></div><div class="v" id="st-cum">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Annualized</span><span class="zh">年化收益</span></div><div class="v" id="st-ann">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Volatility</span><span class="zh">年化波动</span></div><div class="v" id="st-vol">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Sharpe</span><span class="zh">夏普比率</span></div><div class="v" id="st-sharpe">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Max drawdown</span><span class="zh">最大回撤</span></div><div class="v" id="st-mdd">–</div></div>
+        <div class="stat"><div class="k"><span class="en">Since live start</span><span class="zh">实时模拟以来</span></div><div class="v" id="st-live">–</div></div>
+      </div>
+
+      <div class="card chart-card">
+        <div class="chart-legend">
+          <span><i style="background: var(--chart-replay)"></i><span class="en">Replay of frozen rules</span><span class="zh">冻结规则回放</span></span>
+          <span><i style="background: var(--chart-live)"></i><span class="en">Live paper trading</span><span class="zh">实时模拟</span></span>
+        </div>
+        <div id="nav-chart"></div>
+      </div>
+
+      <p class="note">
+        <span class="en">Simulated account with RMB 20M capital, starting <span data-fill="start"></span>. The rules were frozen on <span data-fill="live_from"></span>: everything before that date is a replay of the frozen rules on historical data, and everything after is run live each trading day. Orders fill at the next day's close, in whole contracts, after costs of 3 bp (commodities), 1.5 bp (equity index) and 0.5 bp (bonds) per side.</span>
+        <span class="zh">模拟账户，初始资金 2,000 万元，<span data-fill="start"></span> 开户。规则于 <span data-fill="live_from"></span> 冻结：此前是用冻结规则回放历史数据，此后为每个交易日实时运行。订单在下一交易日收盘按整数手成交，每边扣除成本：商品 3 bp、股指 1.5 bp、国债 0.5 bp。</span>
+      </p>
+      <p class="note">
+        <span class="en">This is a simulated account, not real money, and nothing here is investment advice. Positions and signals are not published.</span>
+        <span class="zh">这是模拟账户，不涉及真实资金，内容不构成任何投资建议；持仓与信号不公开。</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> <span class="en">Zhouchu Shang</span><span class="zh">商周初</span></span>
+    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
+  </div>
+</footer>
+
+<script src="data/nav.js"></script>
+<script src="assets/main.js?v=20261201k"></script>
+</body>
+</html>
