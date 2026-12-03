@@ -19,14 +19,9 @@
   }
 
   function fill() {
-    // wording follows the data: backtest/model labels until real trade records replace them
+    // The owner confirms this page records personal live trades since 2025-01-16.
+    // Keep labels fixed when data exports refresh their internal tags.
     var H = D.holdings || {};
-    document.querySelectorAll("[data-kind]").forEach(function (e) {
-      e.style.display = e.getAttribute("data-kind") === C.kind ? "" : "none";
-    });
-    document.querySelectorAll("[data-hkind]").forEach(function (e) {
-      e.style.display = e.getAttribute("data-hkind") === H.kind ? "" : "none";
-    });
     var set = function (id, txt, sign) {
       var e = document.getElementById(id); if (!e) return;
       e.textContent = txt; e.classList.remove("pos", "neg");
@@ -143,7 +138,7 @@
       MAIN.forEach(function (p, j) { var dd = Math.abs(p.d.getTime() - t); if (dd < best) { best = dd; i = j; } });
       var px = x(MAIN[i].d.getTime()), b = BENCH[Math.min(i, BENCH.length - 1)].v;
       guide.setAttribute("x1", px); guide.setAttribute("x2", px); guide.setAttribute("opacity", 0.5);
-      var mainName = C.kind === "actual" ? (zh() ? "实盘收益" : "My live return") : (zh() ? "策略回测" : "Strategy backtest");
+      var mainName = zh() ? "实盘收益" : "My live return";
       tip.innerHTML = MAIN[i].s + "<br>" + mainName + ": <b>" + pct(MAIN[i].v) + "</b><br>" + (zh() ? "沪深300" : "CSI 300") + ": " + pct(b) +
         "<br>" + (zh() ? "超额" : "Excess") + ": <b>" + pp(MAIN[i].v - b) + (zh() ? " 个百分点" : " pp") + "</b>";
       tip.style.left = Math.min(Math.max(px, 90), W - 90) + "px"; tip.style.top = (m.t + 80) + "px"; tip.style.opacity = 1;

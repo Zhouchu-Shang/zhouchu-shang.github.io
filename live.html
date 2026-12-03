@@ -40,7 +40,7 @@
         <div><span class="k"><span class="en">Live since</span><span class="zh">实盘开始</span></span><span class="v">2025-01-16</span></div>
         <div><span class="k"><span class="en">Account</span><span class="zh">账户</span></span><span class="v"><span class="en">personal A-share account, ~RMB 50,000</span><span class="zh">个人 A 股账户，约 5 万元</span></span></div>
         <div><span class="k"><span class="en">Rebalancing</span><span class="zh">调仓</span></span><span class="v"><span class="en">monthly, 5 ETFs</span><span class="zh">每月，持有 5 只</span></span></div>
-        <div><span class="k"><span data-kind="actual"><span class="en">Trading records through</span><span class="zh">实盘记录截至</span></span><span data-kind="backtest"><span class="en">Data through</span><span class="zh">数据截至</span></span></span><span class="v"><span data-ls="asof"></span></span></div>
+        <div><span class="k"><span class="en">Trading records through</span><span class="zh">实盘记录截至</span></span><span class="v"><span data-ls="asof"></span></span></div>
       </div>
     </div>
   </header>
@@ -48,10 +48,10 @@
   <section>
     <div class="wrap">
       <p class="section-title">
-        <span data-kind="actual"><span class="en">My live return vs benchmark since <span data-ls="start"></span></span><span class="zh"><span data-ls="start"></span> 以来：实盘收益与基准</span></span><span data-kind="backtest"><span class="en">Strategy backtest vs benchmark since <span data-ls="start"></span></span><span class="zh"><span data-ls="start"></span> 以来：策略回测与基准</span></span>
+        <span class="en">My live return vs benchmark since <span data-ls="start"></span></span><span class="zh"><span data-ls="start"></span> 以来：实盘收益与基准</span>
       </p>
       <div class="stat-grid ls-grid">
-        <div class="stat"><div class="k"><span data-kind="actual"><span class="en">My live return</span><span class="zh">实盘收益</span></span><span data-kind="backtest"><span class="en">Strategy (backtest)</span><span class="zh">策略（回测）</span></span></div><div class="v" id="cmp-main-total">–</div></div>
+        <div class="stat"><div class="k"><span class="en">My live return</span><span class="zh">实盘收益</span></div><div class="v" id="cmp-main-total">–</div></div>
         <div class="stat"><div class="k"><span class="en">CSI 300 ETF</span><span class="zh">沪深300 ETF</span></div><div class="v" id="cmp-bench-total">–</div></div>
         <div class="stat"><div class="k"><span class="en">Excess return (pp)</span><span class="zh">超额收益（百分点）</span></div><div class="v" id="cmp-excess">–</div></div>
         <div class="stat"><div class="k"><span class="en">Excess per year (pp)</span><span class="zh">年化超额（百分点）</span></div><div class="v" id="cmp-excess-ann">–</div></div>
@@ -60,17 +60,14 @@
       </div>
       <div class="card chart-card">
         <div class="chart-legend">
-          <span><i style="background: var(--chart-live)"></i><span data-kind="actual"><span class="en">My live return</span><span class="zh">实盘收益</span></span><span data-kind="backtest"><span class="en">Strategy (backtest)</span><span class="zh">策略（回测）</span></span></span>
+          <span><i style="background: var(--chart-live)"></i><span class="en">My live return</span><span class="zh">实盘收益</span></span>
           <span><i style="background: var(--chart-replay)"></i><span class="en">CSI 300 ETF (benchmark)</span><span class="zh">沪深300 ETF（基准）</span></span>
           <span><i style="background: var(--chart-live); opacity: 0.25; height: 8px"></i><span class="en">Excess</span><span class="zh">超额部分</span></span>
         </div>
         <div id="ls-chart" class="ls-chart"></div>
       </div>
-      <p class="note" data-kind="backtest">
-        <span class="en">I began buying ETFs with real money on 16 January 2025. Until my trade records are compiled, the main line is a backtest of the strategy's rules on a RMB 50,000 account (net of commissions of 0.025% with a RMB 5 minimum, slippage, whole lots of 100), not my account's actual return; it will be replaced by my actual return once the records are added.</span>
-        <span class="zh">我从 2025 年 1 月 16 日开始用真实资金买入 ETF。成交记录整理完成前，主线是按策略规则对 5 万元账户做的回测（已扣佣金万 2.5、单笔最低 5 元和滑点，按 100 份整手交易），不是我账户的实际收益；记录补充后会替换为实际收益。</span>
-      </p>
-      <p class="note" data-kind="actual">
+
+      <p class="note">
         <span class="en">I opened my live ETF positions on 16 January 2025. The main line shows the actual cumulative return of my personal account, based on my real holdings and trading records, compared with the CSI 300 ETF over the same period. Excess return = my live cumulative return minus the benchmark's.</span>
         <span class="zh">我于 2025 年 1 月 16 日开始实盘建仓。主线展示我个人账户基于真实持仓与成交记录的实际累计收益，并与同期沪深300 ETF 对比。超额收益 = 我的实盘累计收益 − 基准累计收益。</span>
       </p>
@@ -111,7 +108,7 @@
 
   <section>
     <div class="wrap">
-      <p class="section-title"><span data-kind="actual"><span class="en">Largest rebalances in my live account</span><span class="zh">实盘中较大的几次换手</span></span><span data-kind="backtest"><span class="en">Largest rebalances in the backtest</span><span class="zh">回测中较大的几次换手</span></span></p>
+      <p class="section-title"><span class="en">Largest rebalances in my live account</span><span class="zh">实盘中较大的几次换手</span></p>
       <div class="card table-card rebalance-card" role="region" aria-label="调仓记录 / Rebalance history" tabindex="0">
         <table class="data-table">
           <thead><tr>
@@ -135,8 +132,7 @@
   <section>
     <div class="wrap">
       <p class="section-title">
-        <span data-hkind="actual"><span class="en">My live holdings</span><span class="zh">我的实盘持仓</span></span>
-        <span data-hkind="model"><span class="en">Model account holdings (backtest, started with RMB 50,000)</span><span class="zh">模型账户持仓（回测，初始 5 万元）</span></span>
+        <span class="en">My live holdings</span><span class="zh">我的实盘持仓</span>
       </p>
       <div class="card table-card holdings-card" role="region" aria-label="持仓 / Holdings" tabindex="0">
         <table class="data-table">
@@ -162,8 +158,7 @@
   <section>
     <div class="wrap">
       <p class="section-title">
-        <span data-hkind="actual"><span class="en">Last month's holdings (<span data-hp="month"></span>)</span><span class="zh">上月持仓（<span data-hp="month"></span>）</span></span>
-        <span data-hkind="model"><span class="en">Model account, last month (<span data-hp="month"></span>, backtest)</span><span class="zh">模型账户上月持仓（<span data-hp="month"></span>，回测）</span></span>
+        <span class="en">Last month's live holdings (<span data-hp="month"></span>)</span><span class="zh">上月实盘持仓（<span data-hp="month"></span>）</span>
       </p>
       <div class="card table-card holdings-card" role="region" aria-label="上月持仓 / Last month's holdings" tabindex="0">
         <table class="data-table">
@@ -196,6 +191,6 @@
 
 <script src="data/live_strategy.js?v=20261203c"></script>
 <script src="assets/main.js?v=20261203c"></script>
-<script src="assets/live.js?v=20261203c"></script>
+<script src="assets/live.js?v=20261203-live-records-2"></script>
 </body>
 </html>
