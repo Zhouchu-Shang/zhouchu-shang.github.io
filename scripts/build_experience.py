@@ -363,7 +363,6 @@ def page(title_en, title_zh, desc, body):
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> {t("Zhouchu Shang", "商周初")}</span>
-    <a href="mailto:zs3700@nyu.edu">zs3700@nyu.edu</a>
   </div>
 </footer>
 
